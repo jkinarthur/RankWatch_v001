@@ -1,0 +1,292 @@
+[
+  {
+    "synthetic": true,
+    "case": "stable",
+    "contexts": 40,
+    "queries": 480,
+    "k": 5,
+    "rank_threshold": 1.0,
+    "baseline_gap": 0.0,
+    "current_gap": 0.0,
+    "current_gap_ci": [
+      0.0,
+      0.0
+    ],
+    "gap_change": 0.0,
+    "gap_change_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_absolute_rank_movement": 0.0,
+    "disparity_status": "No threshold alert",
+    "change_status": "No threshold alert",
+    "movement_status": "No threshold alert",
+    "group_metrics": [
+      {
+        "period": "Baseline",
+        "group": "Urban",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Baseline",
+        "group": "Rural",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Urban",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Rural",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      }
+    ],
+    "dataset_sha256": "5a3e6e03aed55d2a7cd8535607d861192c3d492bd6b46749436045899a25a2e7"
+  },
+  {
+    "synthetic": true,
+    "case": "persistent disparity",
+    "contexts": 40,
+    "queries": 480,
+    "k": 5,
+    "rank_threshold": 1.0,
+    "baseline_gap": 3.4,
+    "current_gap": 3.4,
+    "current_gap_ci": [
+      2.825,
+      4.1
+    ],
+    "gap_change": 0.0,
+    "gap_change_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_absolute_rank_movement": 0.0,
+    "disparity_status": "Investigate",
+    "change_status": "No threshold alert",
+    "movement_status": "No threshold alert",
+    "group_metrics": [
+      {
+        "period": "Baseline",
+        "group": "Urban",
+        "selection_rate": 0.425,
+        "mean_exposure": 0.2151221972100144,
+        "mean_rank": 9.125,
+        "observations": 120
+      },
+      {
+        "period": "Baseline",
+        "group": "Rural",
+        "selection_rate": 0.125,
+        "mean_exposure": 0.061656041992134786,
+        "mean_rank": 12.525,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Urban",
+        "selection_rate": 0.425,
+        "mean_exposure": 0.2151221972100144,
+        "mean_rank": 9.125,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Rural",
+        "selection_rate": 0.125,
+        "mean_exposure": 0.061656041992134786,
+        "mean_rank": 12.525,
+        "observations": 120
+      }
+    ],
+    "dataset_sha256": "5a3e6e03aed55d2a7cd8535607d861192c3d492bd6b46749436045899a25a2e7"
+  },
+  {
+    "synthetic": true,
+    "case": "new disparity",
+    "contexts": 40,
+    "queries": 480,
+    "k": 5,
+    "rank_threshold": 1.0,
+    "baseline_gap": 0.0,
+    "current_gap": 3.4,
+    "current_gap_ci": [
+      2.825,
+      4.1
+    ],
+    "gap_change": 3.4,
+    "gap_change_ci": [
+      2.8,
+      4.025
+    ],
+    "mean_absolute_rank_movement": 1.7,
+    "disparity_status": "Investigate",
+    "change_status": "Investigate",
+    "movement_status": "Review context",
+    "group_metrics": [
+      {
+        "period": "Baseline",
+        "group": "Urban",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Baseline",
+        "group": "Rural",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Urban",
+        "selection_rate": 0.425,
+        "mean_exposure": 0.2151221972100144,
+        "mean_rank": 9.125,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Rural",
+        "selection_rate": 0.125,
+        "mean_exposure": 0.061656041992134786,
+        "mean_rank": 12.525,
+        "observations": 120
+      }
+    ],
+    "dataset_sha256": "5a3e6e03aed55d2a7cd8535607d861192c3d492bd6b46749436045899a25a2e7"
+  },
+  {
+    "synthetic": true,
+    "case": "random variation",
+    "contexts": 40,
+    "queries": 480,
+    "k": 5,
+    "rank_threshold": 1.0,
+    "baseline_gap": 0.09166666666666666,
+    "current_gap": 0.04166666666666667,
+    "current_gap_ci": [
+      -0.10020833333333333,
+      0.18333333333333335
+    ],
+    "gap_change": -0.05,
+    "gap_change_ci": [
+      -0.21666666666666665,
+      0.10833333333333332
+    ],
+    "mean_absolute_rank_movement": 0.325,
+    "disparity_status": "No threshold alert",
+    "change_status": "No threshold alert",
+    "movement_status": "No threshold alert",
+    "group_metrics": [
+      {
+        "period": "Baseline",
+        "group": "Urban",
+        "selection_rate": 0.225,
+        "mean_exposure": 0.13062294024393567,
+        "mean_rank": 10.483333333333333,
+        "observations": 120
+      },
+      {
+        "period": "Baseline",
+        "group": "Rural",
+        "selection_rate": 0.23333333333333334,
+        "mean_exposure": 0.1339949016442735,
+        "mean_rank": 10.575,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Urban",
+        "selection_rate": 0.24166666666666667,
+        "mean_exposure": 0.13867495424131393,
+        "mean_rank": 10.458333333333334,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Rural",
+        "selection_rate": 0.23333333333333334,
+        "mean_exposure": 0.14576901828816843,
+        "mean_rank": 10.5,
+        "observations": 120
+      }
+    ],
+    "dataset_sha256": "5a3e6e03aed55d2a7cd8535607d861192c3d492bd6b46749436045899a25a2e7"
+  },
+  {
+    "synthetic": true,
+    "case": "policy change",
+    "contexts": 40,
+    "queries": 480,
+    "k": 5,
+    "rank_threshold": 1.0,
+    "baseline_gap": 0.0,
+    "current_gap": 0.0,
+    "current_gap_ci": [
+      0.0,
+      0.0
+    ],
+    "gap_change": 0.0,
+    "gap_change_ci": [
+      0.0,
+      0.0
+    ],
+    "mean_absolute_rank_movement": 2.55,
+    "disparity_status": "No threshold alert",
+    "change_status": "No threshold alert",
+    "movement_status": "Review context",
+    "group_metrics": [
+      {
+        "period": "Baseline",
+        "group": "Urban",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Baseline",
+        "group": "Rural",
+        "selection_rate": 0.25,
+        "mean_exposure": 0.13804778844626026,
+        "mean_rank": 10.55,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Urban",
+        "selection_rate": 0.225,
+        "mean_exposure": 0.12773897598820286,
+        "mean_rank": 11.65,
+        "observations": 120
+      },
+      {
+        "period": "Current",
+        "group": "Rural",
+        "selection_rate": 0.225,
+        "mean_exposure": 0.12773897598820286,
+        "mean_rank": 11.65,
+        "observations": 120
+      }
+    ],
+    "dataset_sha256": "5a3e6e03aed55d2a7cd8535607d861192c3d492bd6b46749436045899a25a2e7"
+  }
+]

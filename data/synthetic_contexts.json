@@ -1,0 +1,5006 @@
+{
+  "synthetic": true,
+  "seed": 20261215,
+  "contexts": [
+    {
+      "context": "context-000",
+      "focal": {
+        "id": "focal-000",
+        "group": "Urban",
+        "academic": 71.037,
+        "experience": 2.426
+      },
+      "pool": [
+        {
+          "id": "pool-000-00",
+          "group": "Rural",
+          "academic": 78.984,
+          "experience": 4.611
+        },
+        {
+          "id": "pool-000-01",
+          "group": "Urban",
+          "academic": 92.922,
+          "experience": 2.744
+        },
+        {
+          "id": "pool-000-02",
+          "group": "Urban",
+          "academic": 79.15,
+          "experience": 0.226
+        },
+        {
+          "id": "pool-000-03",
+          "group": "Urban",
+          "academic": 84.476,
+          "experience": 2.918
+        },
+        {
+          "id": "pool-000-04",
+          "group": "Rural",
+          "academic": 90.732,
+          "experience": 2.832
+        },
+        {
+          "id": "pool-000-05",
+          "group": "Urban",
+          "academic": 75.178,
+          "experience": 3.781
+        },
+        {
+          "id": "pool-000-06",
+          "group": "Urban",
+          "academic": 78.676,
+          "experience": 3.48
+        },
+        {
+          "id": "pool-000-07",
+          "group": "Urban",
+          "academic": 66.513,
+          "experience": 2.309
+        },
+        {
+          "id": "pool-000-08",
+          "group": "Urban",
+          "academic": 80.923,
+          "experience": 2.221
+        },
+        {
+          "id": "pool-000-09",
+          "group": "Urban",
+          "academic": 90.93,
+          "experience": 4.884
+        },
+        {
+          "id": "pool-000-10",
+          "group": "Urban",
+          "academic": 79.145,
+          "experience": 3.216
+        },
+        {
+          "id": "pool-000-11",
+          "group": "Urban",
+          "academic": 69.067,
+          "experience": 2.177
+        },
+        {
+          "id": "pool-000-12",
+          "group": "Rural",
+          "academic": 60.077,
+          "experience": 2.411
+        },
+        {
+          "id": "pool-000-13",
+          "group": "Urban",
+          "academic": 61.834,
+          "experience": 1.743
+        },
+        {
+          "id": "pool-000-14",
+          "group": "Rural",
+          "academic": 86.41,
+          "experience": 4.723
+        },
+        {
+          "id": "pool-000-15",
+          "group": "Urban",
+          "academic": 77.069,
+          "experience": 1.49
+        },
+        {
+          "id": "pool-000-16",
+          "group": "Rural",
+          "academic": 56.491,
+          "experience": 2.059
+        },
+        {
+          "id": "pool-000-17",
+          "group": "Urban",
+          "academic": 91.369,
+          "experience": 2.986
+        },
+        {
+          "id": "pool-000-18",
+          "group": "Rural",
+          "academic": 67.512,
+          "experience": 2.201
+        }
+      ]
+    },
+    {
+      "context": "context-001",
+      "focal": {
+        "id": "focal-001",
+        "group": "Urban",
+        "academic": 71.114,
+        "experience": 1.537
+      },
+      "pool": [
+        {
+          "id": "pool-001-00",
+          "group": "Rural",
+          "academic": 98.721,
+          "experience": 4.546
+        },
+        {
+          "id": "pool-001-01",
+          "group": "Rural",
+          "academic": 61.294,
+          "experience": 4.403
+        },
+        {
+          "id": "pool-001-02",
+          "group": "Rural",
+          "academic": 74.538,
+          "experience": 3.737
+        },
+        {
+          "id": "pool-001-03",
+          "group": "Urban",
+          "academic": 99.264,
+          "experience": 1.981
+        },
+        {
+          "id": "pool-001-04",
+          "group": "Urban",
+          "academic": 99.67,
+          "experience": 2.176
+        },
+        {
+          "id": "pool-001-05",
+          "group": "Urban",
+          "academic": 85.147,
+          "experience": 1.082
+        },
+        {
+          "id": "pool-001-06",
+          "group": "Urban",
+          "academic": 76.15,
+          "experience": 0.82
+        },
+        {
+          "id": "pool-001-07",
+          "group": "Rural",
+          "academic": 91.236,
+          "experience": 4.119
+        },
+        {
+          "id": "pool-001-08",
+          "group": "Urban",
+          "academic": 96.699,
+          "experience": 1.924
+        },
+        {
+          "id": "pool-001-09",
+          "group": "Urban",
+          "academic": 93.325,
+          "experience": 1.723
+        },
+        {
+          "id": "pool-001-10",
+          "group": "Rural",
+          "academic": 66.888,
+          "experience": 3.044
+        },
+        {
+          "id": "pool-001-11",
+          "group": "Rural",
+          "academic": 87.649,
+          "experience": 2.4
+        },
+        {
+          "id": "pool-001-12",
+          "group": "Rural",
+          "academic": 64.042,
+          "experience": 2.259
+        },
+        {
+          "id": "pool-001-13",
+          "group": "Urban",
+          "academic": 78.599,
+          "experience": 3.307
+        },
+        {
+          "id": "pool-001-14",
+          "group": "Urban",
+          "academic": 56.159,
+          "experience": 0.21
+        },
+        {
+          "id": "pool-001-15",
+          "group": "Rural",
+          "academic": 89.279,
+          "experience": 0.659
+        },
+        {
+          "id": "pool-001-16",
+          "group": "Urban",
+          "academic": 75.279,
+          "experience": 3.337
+        },
+        {
+          "id": "pool-001-17",
+          "group": "Rural",
+          "academic": 77.354,
+          "experience": 4.144
+        },
+        {
+          "id": "pool-001-18",
+          "group": "Rural",
+          "academic": 65.181,
+          "experience": 4.626
+        }
+      ]
+    },
+    {
+      "context": "context-002",
+      "focal": {
+        "id": "focal-002",
+        "group": "Urban",
+        "academic": 97.251,
+        "experience": 4.494
+      },
+      "pool": [
+        {
+          "id": "pool-002-00",
+          "group": "Urban",
+          "academic": 80.44,
+          "experience": 0.868
+        },
+        {
+          "id": "pool-002-01",
+          "group": "Urban",
+          "academic": 66.641,
+          "experience": 0.341
+        },
+        {
+          "id": "pool-002-02",
+          "group": "Rural",
+          "academic": 71.112,
+          "experience": 1.525
+        },
+        {
+          "id": "pool-002-03",
+          "group": "Rural",
+          "academic": 72.351,
+          "experience": 2.532
+        },
+        {
+          "id": "pool-002-04",
+          "group": "Rural",
+          "academic": 63.534,
+          "experience": 3.045
+        },
+        {
+          "id": "pool-002-05",
+          "group": "Urban",
+          "academic": 56.607,
+          "experience": 1.606
+        },
+        {
+          "id": "pool-002-06",
+          "group": "Urban",
+          "academic": 56.226,
+          "experience": 2.747
+        },
+        {
+          "id": "pool-002-07",
+          "group": "Urban",
+          "academic": 62.693,
+          "experience": 0.411
+        },
+        {
+          "id": "pool-002-08",
+          "group": "Rural",
+          "academic": 80.642,
+          "experience": 1.64
+        },
+        {
+          "id": "pool-002-09",
+          "group": "Rural",
+          "academic": 75.404,
+          "experience": 3.862
+        },
+        {
+          "id": "pool-002-10",
+          "group": "Urban",
+          "academic": 62.709,
+          "experience": 2.509
+        },
+        {
+          "id": "pool-002-11",
+          "group": "Urban",
+          "academic": 69.311,
+          "experience": 4.784
+        },
+        {
+          "id": "pool-002-12",
+          "group": "Rural",
+          "academic": 75.7,
+          "experience": 1.114
+        },
+        {
+          "id": "pool-002-13",
+          "group": "Urban",
+          "academic": 84.668,
+          "experience": 2.146
+        },
+        {
+          "id": "pool-002-14",
+          "group": "Rural",
+          "academic": 72.805,
+          "experience": 1.908
+        },
+        {
+          "id": "pool-002-15",
+          "group": "Urban",
+          "academic": 92.734,
+          "experience": 3.3
+        },
+        {
+          "id": "pool-002-16",
+          "group": "Urban",
+          "academic": 60.649,
+          "experience": 1.296
+        },
+        {
+          "id": "pool-002-17",
+          "group": "Urban",
+          "academic": 65.015,
+          "experience": 3.651
+        },
+        {
+          "id": "pool-002-18",
+          "group": "Rural",
+          "academic": 90.186,
+          "experience": 4.27
+        }
+      ]
+    },
+    {
+      "context": "context-003",
+      "focal": {
+        "id": "focal-003",
+        "group": "Urban",
+        "academic": 99.145,
+        "experience": 0.68
+      },
+      "pool": [
+        {
+          "id": "pool-003-00",
+          "group": "Urban",
+          "academic": 71.686,
+          "experience": 4.823
+        },
+        {
+          "id": "pool-003-01",
+          "group": "Urban",
+          "academic": 90.087,
+          "experience": 2.726
+        },
+        {
+          "id": "pool-003-02",
+          "group": "Rural",
+          "academic": 61.784,
+          "experience": 0.791
+        },
+        {
+          "id": "pool-003-03",
+          "group": "Urban",
+          "academic": 80.878,
+          "experience": 4.5
+        },
+        {
+          "id": "pool-003-04",
+          "group": "Rural",
+          "academic": 57.755,
+          "experience": 0.755
+        },
+        {
+          "id": "pool-003-05",
+          "group": "Urban",
+          "academic": 91.47,
+          "experience": 4.424
+        },
+        {
+          "id": "pool-003-06",
+          "group": "Rural",
+          "academic": 92.728,
+          "experience": 2.369
+        },
+        {
+          "id": "pool-003-07",
+          "group": "Urban",
+          "academic": 92.969,
+          "experience": 3.313
+        },
+        {
+          "id": "pool-003-08",
+          "group": "Rural",
+          "academic": 61.648,
+          "experience": 3.963
+        },
+        {
+          "id": "pool-003-09",
+          "group": "Urban",
+          "academic": 78.405,
+          "experience": 4.346
+        },
+        {
+          "id": "pool-003-10",
+          "group": "Urban",
+          "academic": 84.069,
+          "experience": 4.344
+        },
+        {
+          "id": "pool-003-11",
+          "group": "Rural",
+          "academic": 60.171,
+          "experience": 0.771
+        },
+        {
+          "id": "pool-003-12",
+          "group": "Urban",
+          "academic": 91.93,
+          "experience": 3.125
+        },
+        {
+          "id": "pool-003-13",
+          "group": "Urban",
+          "academic": 97.435,
+          "experience": 2.707
+        },
+        {
+          "id": "pool-003-14",
+          "group": "Rural",
+          "academic": 91.738,
+          "experience": 4.235
+        },
+        {
+          "id": "pool-003-15",
+          "group": "Urban",
+          "academic": 92.056,
+          "experience": 1.379
+        },
+        {
+          "id": "pool-003-16",
+          "group": "Urban",
+          "academic": 65.071,
+          "experience": 4.029
+        },
+        {
+          "id": "pool-003-17",
+          "group": "Rural",
+          "academic": 75.152,
+          "experience": 1.418
+        },
+        {
+          "id": "pool-003-18",
+          "group": "Rural",
+          "academic": 92.445,
+          "experience": 1.861
+        }
+      ]
+    },
+    {
+      "context": "context-004",
+      "focal": {
+        "id": "focal-004",
+        "group": "Urban",
+        "academic": 67.145,
+        "experience": 0.732
+      },
+      "pool": [
+        {
+          "id": "pool-004-00",
+          "group": "Urban",
+          "academic": 92.323,
+          "experience": 1.875
+        },
+        {
+          "id": "pool-004-01",
+          "group": "Urban",
+          "academic": 69.253,
+          "experience": 0.278
+        },
+        {
+          "id": "pool-004-02",
+          "group": "Urban",
+          "academic": 73.851,
+          "experience": 0.176
+        },
+        {
+          "id": "pool-004-03",
+          "group": "Urban",
+          "academic": 78.378,
+          "experience": 3.893
+        },
+        {
+          "id": "pool-004-04",
+          "group": "Urban",
+          "academic": 75.526,
+          "experience": 0.648
+        },
+        {
+          "id": "pool-004-05",
+          "group": "Rural",
+          "academic": 56.948,
+          "experience": 1.37
+        },
+        {
+          "id": "pool-004-06",
+          "group": "Urban",
+          "academic": 67.283,
+          "experience": 1.793
+        },
+        {
+          "id": "pool-004-07",
+          "group": "Urban",
+          "academic": 94.797,
+          "experience": 3.331
+        },
+        {
+          "id": "pool-004-08",
+          "group": "Rural",
+          "academic": 96.889,
+          "experience": 1.107
+        },
+        {
+          "id": "pool-004-09",
+          "group": "Rural",
+          "academic": 86.976,
+          "experience": 3.306
+        },
+        {
+          "id": "pool-004-10",
+          "group": "Urban",
+          "academic": 87.687,
+          "experience": 2.533
+        },
+        {
+          "id": "pool-004-11",
+          "group": "Urban",
+          "academic": 81.525,
+          "experience": 3.115
+        },
+        {
+          "id": "pool-004-12",
+          "group": "Urban",
+          "academic": 76.549,
+          "experience": 2.961
+        },
+        {
+          "id": "pool-004-13",
+          "group": "Rural",
+          "academic": 74.096,
+          "experience": 3.972
+        },
+        {
+          "id": "pool-004-14",
+          "group": "Rural",
+          "academic": 92.5,
+          "experience": 4.081
+        },
+        {
+          "id": "pool-004-15",
+          "group": "Rural",
+          "academic": 68.618,
+          "experience": 0.257
+        },
+        {
+          "id": "pool-004-16",
+          "group": "Rural",
+          "academic": 86.916,
+          "experience": 0.481
+        },
+        {
+          "id": "pool-004-17",
+          "group": "Urban",
+          "academic": 63.499,
+          "experience": 2.04
+        },
+        {
+          "id": "pool-004-18",
+          "group": "Rural",
+          "academic": 58.363,
+          "experience": 0.194
+        }
+      ]
+    },
+    {
+      "context": "context-005",
+      "focal": {
+        "id": "focal-005",
+        "group": "Urban",
+        "academic": 75.045,
+        "experience": 4.474
+      },
+      "pool": [
+        {
+          "id": "pool-005-00",
+          "group": "Urban",
+          "academic": 57.703,
+          "experience": 0.719
+        },
+        {
+          "id": "pool-005-01",
+          "group": "Rural",
+          "academic": 71.965,
+          "experience": 2.088
+        },
+        {
+          "id": "pool-005-02",
+          "group": "Urban",
+          "academic": 88.618,
+          "experience": 1.91
+        },
+        {
+          "id": "pool-005-03",
+          "group": "Rural",
+          "academic": 79.953,
+          "experience": 0.188
+        },
+        {
+          "id": "pool-005-04",
+          "group": "Rural",
+          "academic": 88.242,
+          "experience": 0.303
+        },
+        {
+          "id": "pool-005-05",
+          "group": "Rural",
+          "academic": 89.75,
+          "experience": 4.809
+        },
+        {
+          "id": "pool-005-06",
+          "group": "Rural",
+          "academic": 60.657,
+          "experience": 4.831
+        },
+        {
+          "id": "pool-005-07",
+          "group": "Urban",
+          "academic": 98.301,
+          "experience": 4.136
+        },
+        {
+          "id": "pool-005-08",
+          "group": "Rural",
+          "academic": 70.727,
+          "experience": 3.195
+        },
+        {
+          "id": "pool-005-09",
+          "group": "Urban",
+          "academic": 78.774,
+          "experience": 2.331
+        },
+        {
+          "id": "pool-005-10",
+          "group": "Rural",
+          "academic": 57.048,
+          "experience": 1.364
+        },
+        {
+          "id": "pool-005-11",
+          "group": "Rural",
+          "academic": 62.439,
+          "experience": 0.31
+        },
+        {
+          "id": "pool-005-12",
+          "group": "Rural",
+          "academic": 70.38,
+          "experience": 3.921
+        },
+        {
+          "id": "pool-005-13",
+          "group": "Urban",
+          "academic": 66.318,
+          "experience": 1.115
+        },
+        {
+          "id": "pool-005-14",
+          "group": "Urban",
+          "academic": 73.114,
+          "experience": 2.372
+        },
+        {
+          "id": "pool-005-15",
+          "group": "Rural",
+          "academic": 87.532,
+          "experience": 3.92
+        },
+        {
+          "id": "pool-005-16",
+          "group": "Rural",
+          "academic": 69.657,
+          "experience": 1.035
+        },
+        {
+          "id": "pool-005-17",
+          "group": "Urban",
+          "academic": 88.911,
+          "experience": 4.517
+        },
+        {
+          "id": "pool-005-18",
+          "group": "Rural",
+          "academic": 66.989,
+          "experience": 1.19
+        }
+      ]
+    },
+    {
+      "context": "context-006",
+      "focal": {
+        "id": "focal-006",
+        "group": "Urban",
+        "academic": 94.502,
+        "experience": 2.41
+      },
+      "pool": [
+        {
+          "id": "pool-006-00",
+          "group": "Urban",
+          "academic": 74.182,
+          "experience": 4.446
+        },
+        {
+          "id": "pool-006-01",
+          "group": "Urban",
+          "academic": 60.233,
+          "experience": 3.09
+        },
+        {
+          "id": "pool-006-02",
+          "group": "Urban",
+          "academic": 60.787,
+          "experience": 2.05
+        },
+        {
+          "id": "pool-006-03",
+          "group": "Rural",
+          "academic": 82.909,
+          "experience": 0.874
+        },
+        {
+          "id": "pool-006-04",
+          "group": "Urban",
+          "academic": 57.615,
+          "experience": 3.433
+        },
+        {
+          "id": "pool-006-05",
+          "group": "Urban",
+          "academic": 79.757,
+          "experience": 2.73
+        },
+        {
+          "id": "pool-006-06",
+          "group": "Urban",
+          "academic": 95.343,
+          "experience": 1.201
+        },
+        {
+          "id": "pool-006-07",
+          "group": "Rural",
+          "academic": 62.275,
+          "experience": 3.487
+        },
+        {
+          "id": "pool-006-08",
+          "group": "Rural",
+          "academic": 92.171,
+          "experience": 1.321
+        },
+        {
+          "id": "pool-006-09",
+          "group": "Rural",
+          "academic": 85.602,
+          "experience": 0.504
+        },
+        {
+          "id": "pool-006-10",
+          "group": "Urban",
+          "academic": 64.811,
+          "experience": 3.031
+        },
+        {
+          "id": "pool-006-11",
+          "group": "Rural",
+          "academic": 95.666,
+          "experience": 4.556
+        },
+        {
+          "id": "pool-006-12",
+          "group": "Urban",
+          "academic": 83.156,
+          "experience": 1.796
+        },
+        {
+          "id": "pool-006-13",
+          "group": "Rural",
+          "academic": 60.27,
+          "experience": 2.571
+        },
+        {
+          "id": "pool-006-14",
+          "group": "Urban",
+          "academic": 89.193,
+          "experience": 0.048
+        },
+        {
+          "id": "pool-006-15",
+          "group": "Rural",
+          "academic": 72.076,
+          "experience": 3.52
+        },
+        {
+          "id": "pool-006-16",
+          "group": "Urban",
+          "academic": 69.236,
+          "experience": 0.776
+        },
+        {
+          "id": "pool-006-17",
+          "group": "Urban",
+          "academic": 99.745,
+          "experience": 3.56
+        },
+        {
+          "id": "pool-006-18",
+          "group": "Rural",
+          "academic": 97.329,
+          "experience": 1.906
+        }
+      ]
+    },
+    {
+      "context": "context-007",
+      "focal": {
+        "id": "focal-007",
+        "group": "Urban",
+        "academic": 56.775,
+        "experience": 3.939
+      },
+      "pool": [
+        {
+          "id": "pool-007-00",
+          "group": "Rural",
+          "academic": 93.982,
+          "experience": 1.028
+        },
+        {
+          "id": "pool-007-01",
+          "group": "Rural",
+          "academic": 90.899,
+          "experience": 1.78
+        },
+        {
+          "id": "pool-007-02",
+          "group": "Urban",
+          "academic": 88.625,
+          "experience": 2.091
+        },
+        {
+          "id": "pool-007-03",
+          "group": "Urban",
+          "academic": 66.54,
+          "experience": 2.085
+        },
+        {
+          "id": "pool-007-04",
+          "group": "Urban",
+          "academic": 91.335,
+          "experience": 4.435
+        },
+        {
+          "id": "pool-007-05",
+          "group": "Urban",
+          "academic": 89.984,
+          "experience": 3.182
+        },
+        {
+          "id": "pool-007-06",
+          "group": "Rural",
+          "academic": 64.764,
+          "experience": 1.654
+        },
+        {
+          "id": "pool-007-07",
+          "group": "Rural",
+          "academic": 88.434,
+          "experience": 4.882
+        },
+        {
+          "id": "pool-007-08",
+          "group": "Rural",
+          "academic": 87.456,
+          "experience": 1.609
+        },
+        {
+          "id": "pool-007-09",
+          "group": "Urban",
+          "academic": 62.747,
+          "experience": 4.995
+        },
+        {
+          "id": "pool-007-10",
+          "group": "Rural",
+          "academic": 72.782,
+          "experience": 0.552
+        },
+        {
+          "id": "pool-007-11",
+          "group": "Urban",
+          "academic": 67.092,
+          "experience": 3.634
+        },
+        {
+          "id": "pool-007-12",
+          "group": "Rural",
+          "academic": 73.531,
+          "experience": 1.28
+        },
+        {
+          "id": "pool-007-13",
+          "group": "Urban",
+          "academic": 84.062,
+          "experience": 4.282
+        },
+        {
+          "id": "pool-007-14",
+          "group": "Rural",
+          "academic": 89.366,
+          "experience": 4.404
+        },
+        {
+          "id": "pool-007-15",
+          "group": "Rural",
+          "academic": 72.183,
+          "experience": 4.676
+        },
+        {
+          "id": "pool-007-16",
+          "group": "Urban",
+          "academic": 99.622,
+          "experience": 1.905
+        },
+        {
+          "id": "pool-007-17",
+          "group": "Rural",
+          "academic": 71.595,
+          "experience": 2.159
+        },
+        {
+          "id": "pool-007-18",
+          "group": "Rural",
+          "academic": 78.634,
+          "experience": 4.9
+        }
+      ]
+    },
+    {
+      "context": "context-008",
+      "focal": {
+        "id": "focal-008",
+        "group": "Urban",
+        "academic": 96.809,
+        "experience": 2.794
+      },
+      "pool": [
+        {
+          "id": "pool-008-00",
+          "group": "Urban",
+          "academic": 95.931,
+          "experience": 1.024
+        },
+        {
+          "id": "pool-008-01",
+          "group": "Urban",
+          "academic": 72.231,
+          "experience": 4.829
+        },
+        {
+          "id": "pool-008-02",
+          "group": "Urban",
+          "academic": 68.897,
+          "experience": 3.525
+        },
+        {
+          "id": "pool-008-03",
+          "group": "Rural",
+          "academic": 98.703,
+          "experience": 0.955
+        },
+        {
+          "id": "pool-008-04",
+          "group": "Urban",
+          "academic": 72.562,
+          "experience": 2.692
+        },
+        {
+          "id": "pool-008-05",
+          "group": "Rural",
+          "academic": 57.258,
+          "experience": 1.313
+        },
+        {
+          "id": "pool-008-06",
+          "group": "Urban",
+          "academic": 56.428,
+          "experience": 3.88
+        },
+        {
+          "id": "pool-008-07",
+          "group": "Urban",
+          "academic": 88.347,
+          "experience": 0.419
+        },
+        {
+          "id": "pool-008-08",
+          "group": "Rural",
+          "academic": 91.973,
+          "experience": 2.219
+        },
+        {
+          "id": "pool-008-09",
+          "group": "Rural",
+          "academic": 80.682,
+          "experience": 1.629
+        },
+        {
+          "id": "pool-008-10",
+          "group": "Rural",
+          "academic": 95.652,
+          "experience": 2.785
+        },
+        {
+          "id": "pool-008-11",
+          "group": "Rural",
+          "academic": 79.426,
+          "experience": 1.819
+        },
+        {
+          "id": "pool-008-12",
+          "group": "Urban",
+          "academic": 99.979,
+          "experience": 2.326
+        },
+        {
+          "id": "pool-008-13",
+          "group": "Rural",
+          "academic": 99.894,
+          "experience": 1.543
+        },
+        {
+          "id": "pool-008-14",
+          "group": "Urban",
+          "academic": 98.644,
+          "experience": 3.802
+        },
+        {
+          "id": "pool-008-15",
+          "group": "Rural",
+          "academic": 69.019,
+          "experience": 1.665
+        },
+        {
+          "id": "pool-008-16",
+          "group": "Urban",
+          "academic": 59.594,
+          "experience": 0.442
+        },
+        {
+          "id": "pool-008-17",
+          "group": "Rural",
+          "academic": 94.904,
+          "experience": 1.9
+        },
+        {
+          "id": "pool-008-18",
+          "group": "Urban",
+          "academic": 68.298,
+          "experience": 0.759
+        }
+      ]
+    },
+    {
+      "context": "context-009",
+      "focal": {
+        "id": "focal-009",
+        "group": "Urban",
+        "academic": 86.345,
+        "experience": 3.415
+      },
+      "pool": [
+        {
+          "id": "pool-009-00",
+          "group": "Rural",
+          "academic": 65.476,
+          "experience": 2.422
+        },
+        {
+          "id": "pool-009-01",
+          "group": "Rural",
+          "academic": 65.913,
+          "experience": 2.845
+        },
+        {
+          "id": "pool-009-02",
+          "group": "Rural",
+          "academic": 60.714,
+          "experience": 4.429
+        },
+        {
+          "id": "pool-009-03",
+          "group": "Rural",
+          "academic": 93.45,
+          "experience": 4.67
+        },
+        {
+          "id": "pool-009-04",
+          "group": "Urban",
+          "academic": 84.278,
+          "experience": 0.54
+        },
+        {
+          "id": "pool-009-05",
+          "group": "Urban",
+          "academic": 93.531,
+          "experience": 3.456
+        },
+        {
+          "id": "pool-009-06",
+          "group": "Urban",
+          "academic": 83.685,
+          "experience": 0.912
+        },
+        {
+          "id": "pool-009-07",
+          "group": "Rural",
+          "academic": 62.551,
+          "experience": 2.065
+        },
+        {
+          "id": "pool-009-08",
+          "group": "Urban",
+          "academic": 79.96,
+          "experience": 2.827
+        },
+        {
+          "id": "pool-009-09",
+          "group": "Rural",
+          "academic": 65.105,
+          "experience": 1.343
+        },
+        {
+          "id": "pool-009-10",
+          "group": "Urban",
+          "academic": 62.931,
+          "experience": 1.739
+        },
+        {
+          "id": "pool-009-11",
+          "group": "Rural",
+          "academic": 76.888,
+          "experience": 1.98
+        },
+        {
+          "id": "pool-009-12",
+          "group": "Urban",
+          "academic": 80.818,
+          "experience": 2.948
+        },
+        {
+          "id": "pool-009-13",
+          "group": "Urban",
+          "academic": 85.276,
+          "experience": 1.091
+        },
+        {
+          "id": "pool-009-14",
+          "group": "Urban",
+          "academic": 97.274,
+          "experience": 1.679
+        },
+        {
+          "id": "pool-009-15",
+          "group": "Urban",
+          "academic": 71.775,
+          "experience": 3.221
+        },
+        {
+          "id": "pool-009-16",
+          "group": "Rural",
+          "academic": 58.972,
+          "experience": 2.886
+        },
+        {
+          "id": "pool-009-17",
+          "group": "Rural",
+          "academic": 95.225,
+          "experience": 4.379
+        },
+        {
+          "id": "pool-009-18",
+          "group": "Urban",
+          "academic": 85.075,
+          "experience": 2.332
+        }
+      ]
+    },
+    {
+      "context": "context-010",
+      "focal": {
+        "id": "focal-010",
+        "group": "Urban",
+        "academic": 60.231,
+        "experience": 1.636
+      },
+      "pool": [
+        {
+          "id": "pool-010-00",
+          "group": "Urban",
+          "academic": 78.679,
+          "experience": 2.446
+        },
+        {
+          "id": "pool-010-01",
+          "group": "Urban",
+          "academic": 61.973,
+          "experience": 2.197
+        },
+        {
+          "id": "pool-010-02",
+          "group": "Urban",
+          "academic": 58.513,
+          "experience": 1.056
+        },
+        {
+          "id": "pool-010-03",
+          "group": "Rural",
+          "academic": 68.205,
+          "experience": 4.358
+        },
+        {
+          "id": "pool-010-04",
+          "group": "Rural",
+          "academic": 91.388,
+          "experience": 0.522
+        },
+        {
+          "id": "pool-010-05",
+          "group": "Rural",
+          "academic": 68.607,
+          "experience": 1.775
+        },
+        {
+          "id": "pool-010-06",
+          "group": "Rural",
+          "academic": 90.2,
+          "experience": 0.33
+        },
+        {
+          "id": "pool-010-07",
+          "group": "Rural",
+          "academic": 56.285,
+          "experience": 1.477
+        },
+        {
+          "id": "pool-010-08",
+          "group": "Urban",
+          "academic": 67.766,
+          "experience": 0.084
+        },
+        {
+          "id": "pool-010-09",
+          "group": "Urban",
+          "academic": 55.994,
+          "experience": 1.782
+        },
+        {
+          "id": "pool-010-10",
+          "group": "Rural",
+          "academic": 56.265,
+          "experience": 0.873
+        },
+        {
+          "id": "pool-010-11",
+          "group": "Rural",
+          "academic": 65.874,
+          "experience": 4.531
+        },
+        {
+          "id": "pool-010-12",
+          "group": "Rural",
+          "academic": 86.917,
+          "experience": 2.301
+        },
+        {
+          "id": "pool-010-13",
+          "group": "Urban",
+          "academic": 66.721,
+          "experience": 4.071
+        },
+        {
+          "id": "pool-010-14",
+          "group": "Urban",
+          "academic": 74.306,
+          "experience": 2.647
+        },
+        {
+          "id": "pool-010-15",
+          "group": "Rural",
+          "academic": 55.147,
+          "experience": 2.193
+        },
+        {
+          "id": "pool-010-16",
+          "group": "Urban",
+          "academic": 76.851,
+          "experience": 4.786
+        },
+        {
+          "id": "pool-010-17",
+          "group": "Rural",
+          "academic": 89.758,
+          "experience": 4.624
+        },
+        {
+          "id": "pool-010-18",
+          "group": "Urban",
+          "academic": 85.461,
+          "experience": 0.352
+        }
+      ]
+    },
+    {
+      "context": "context-011",
+      "focal": {
+        "id": "focal-011",
+        "group": "Urban",
+        "academic": 79.017,
+        "experience": 1.965
+      },
+      "pool": [
+        {
+          "id": "pool-011-00",
+          "group": "Rural",
+          "academic": 64.781,
+          "experience": 2.849
+        },
+        {
+          "id": "pool-011-01",
+          "group": "Rural",
+          "academic": 56.581,
+          "experience": 0.463
+        },
+        {
+          "id": "pool-011-02",
+          "group": "Rural",
+          "academic": 57.401,
+          "experience": 0.623
+        },
+        {
+          "id": "pool-011-03",
+          "group": "Rural",
+          "academic": 80.944,
+          "experience": 0.162
+        },
+        {
+          "id": "pool-011-04",
+          "group": "Rural",
+          "academic": 82.429,
+          "experience": 0.17
+        },
+        {
+          "id": "pool-011-05",
+          "group": "Rural",
+          "academic": 57.309,
+          "experience": 3.841
+        },
+        {
+          "id": "pool-011-06",
+          "group": "Rural",
+          "academic": 90.784,
+          "experience": 1.383
+        },
+        {
+          "id": "pool-011-07",
+          "group": "Urban",
+          "academic": 90.282,
+          "experience": 0.64
+        },
+        {
+          "id": "pool-011-08",
+          "group": "Urban",
+          "academic": 91.253,
+          "experience": 4.433
+        },
+        {
+          "id": "pool-011-09",
+          "group": "Rural",
+          "academic": 85.593,
+          "experience": 3.146
+        },
+        {
+          "id": "pool-011-10",
+          "group": "Rural",
+          "academic": 60.622,
+          "experience": 3.88
+        },
+        {
+          "id": "pool-011-11",
+          "group": "Rural",
+          "academic": 57.918,
+          "experience": 4.688
+        },
+        {
+          "id": "pool-011-12",
+          "group": "Rural",
+          "academic": 65.387,
+          "experience": 2.204
+        },
+        {
+          "id": "pool-011-13",
+          "group": "Rural",
+          "academic": 78.353,
+          "experience": 0.386
+        },
+        {
+          "id": "pool-011-14",
+          "group": "Rural",
+          "academic": 83.501,
+          "experience": 3.872
+        },
+        {
+          "id": "pool-011-15",
+          "group": "Urban",
+          "academic": 69.608,
+          "experience": 1.777
+        },
+        {
+          "id": "pool-011-16",
+          "group": "Rural",
+          "academic": 97.519,
+          "experience": 3.317
+        },
+        {
+          "id": "pool-011-17",
+          "group": "Rural",
+          "academic": 70.311,
+          "experience": 1.809
+        },
+        {
+          "id": "pool-011-18",
+          "group": "Rural",
+          "academic": 77.587,
+          "experience": 1.5
+        }
+      ]
+    },
+    {
+      "context": "context-012",
+      "focal": {
+        "id": "focal-012",
+        "group": "Urban",
+        "academic": 65.337,
+        "experience": 2.725
+      },
+      "pool": [
+        {
+          "id": "pool-012-00",
+          "group": "Rural",
+          "academic": 62.743,
+          "experience": 2.958
+        },
+        {
+          "id": "pool-012-01",
+          "group": "Rural",
+          "academic": 84.796,
+          "experience": 4.023
+        },
+        {
+          "id": "pool-012-02",
+          "group": "Urban",
+          "academic": 79.704,
+          "experience": 2.139
+        },
+        {
+          "id": "pool-012-03",
+          "group": "Rural",
+          "academic": 90.897,
+          "experience": 1.602
+        },
+        {
+          "id": "pool-012-04",
+          "group": "Rural",
+          "academic": 78.302,
+          "experience": 0.318
+        },
+        {
+          "id": "pool-012-05",
+          "group": "Rural",
+          "academic": 84.149,
+          "experience": 3.572
+        },
+        {
+          "id": "pool-012-06",
+          "group": "Rural",
+          "academic": 61.496,
+          "experience": 4.493
+        },
+        {
+          "id": "pool-012-07",
+          "group": "Rural",
+          "academic": 58.766,
+          "experience": 0.119
+        },
+        {
+          "id": "pool-012-08",
+          "group": "Rural",
+          "academic": 67.859,
+          "experience": 0.9
+        },
+        {
+          "id": "pool-012-09",
+          "group": "Urban",
+          "academic": 73.6,
+          "experience": 0.039
+        },
+        {
+          "id": "pool-012-10",
+          "group": "Rural",
+          "academic": 66.367,
+          "experience": 0.646
+        },
+        {
+          "id": "pool-012-11",
+          "group": "Rural",
+          "academic": 87.938,
+          "experience": 2.032
+        },
+        {
+          "id": "pool-012-12",
+          "group": "Rural",
+          "academic": 87.511,
+          "experience": 4.185
+        },
+        {
+          "id": "pool-012-13",
+          "group": "Urban",
+          "academic": 64.695,
+          "experience": 0.699
+        },
+        {
+          "id": "pool-012-14",
+          "group": "Rural",
+          "academic": 92.217,
+          "experience": 0.181
+        },
+        {
+          "id": "pool-012-15",
+          "group": "Rural",
+          "academic": 67.725,
+          "experience": 4.85
+        },
+        {
+          "id": "pool-012-16",
+          "group": "Rural",
+          "academic": 75.596,
+          "experience": 4.448
+        },
+        {
+          "id": "pool-012-17",
+          "group": "Rural",
+          "academic": 77.99,
+          "experience": 2.854
+        },
+        {
+          "id": "pool-012-18",
+          "group": "Urban",
+          "academic": 63.631,
+          "experience": 2.716
+        }
+      ]
+    },
+    {
+      "context": "context-013",
+      "focal": {
+        "id": "focal-013",
+        "group": "Urban",
+        "academic": 76.622,
+        "experience": 1.177
+      },
+      "pool": [
+        {
+          "id": "pool-013-00",
+          "group": "Rural",
+          "academic": 75.278,
+          "experience": 2.074
+        },
+        {
+          "id": "pool-013-01",
+          "group": "Urban",
+          "academic": 87.7,
+          "experience": 1.09
+        },
+        {
+          "id": "pool-013-02",
+          "group": "Urban",
+          "academic": 75.137,
+          "experience": 2.704
+        },
+        {
+          "id": "pool-013-03",
+          "group": "Urban",
+          "academic": 93.676,
+          "experience": 4.021
+        },
+        {
+          "id": "pool-013-04",
+          "group": "Urban",
+          "academic": 97.099,
+          "experience": 4.536
+        },
+        {
+          "id": "pool-013-05",
+          "group": "Urban",
+          "academic": 83.888,
+          "experience": 4.685
+        },
+        {
+          "id": "pool-013-06",
+          "group": "Urban",
+          "academic": 68.923,
+          "experience": 0.46
+        },
+        {
+          "id": "pool-013-07",
+          "group": "Urban",
+          "academic": 66.917,
+          "experience": 3.302
+        },
+        {
+          "id": "pool-013-08",
+          "group": "Urban",
+          "academic": 72.107,
+          "experience": 1.655
+        },
+        {
+          "id": "pool-013-09",
+          "group": "Rural",
+          "academic": 66.199,
+          "experience": 3.258
+        },
+        {
+          "id": "pool-013-10",
+          "group": "Rural",
+          "academic": 77.947,
+          "experience": 0.371
+        },
+        {
+          "id": "pool-013-11",
+          "group": "Urban",
+          "academic": 64.636,
+          "experience": 0.017
+        },
+        {
+          "id": "pool-013-12",
+          "group": "Urban",
+          "academic": 68.787,
+          "experience": 1.878
+        },
+        {
+          "id": "pool-013-13",
+          "group": "Urban",
+          "academic": 80.96,
+          "experience": 0.702
+        },
+        {
+          "id": "pool-013-14",
+          "group": "Urban",
+          "academic": 70.359,
+          "experience": 0.239
+        },
+        {
+          "id": "pool-013-15",
+          "group": "Rural",
+          "academic": 79.906,
+          "experience": 0.773
+        },
+        {
+          "id": "pool-013-16",
+          "group": "Rural",
+          "academic": 80.983,
+          "experience": 1.573
+        },
+        {
+          "id": "pool-013-17",
+          "group": "Rural",
+          "academic": 94.619,
+          "experience": 1.93
+        },
+        {
+          "id": "pool-013-18",
+          "group": "Urban",
+          "academic": 55.053,
+          "experience": 1.285
+        }
+      ]
+    },
+    {
+      "context": "context-014",
+      "focal": {
+        "id": "focal-014",
+        "group": "Urban",
+        "academic": 57.891,
+        "experience": 1.779
+      },
+      "pool": [
+        {
+          "id": "pool-014-00",
+          "group": "Urban",
+          "academic": 71.602,
+          "experience": 0.043
+        },
+        {
+          "id": "pool-014-01",
+          "group": "Urban",
+          "academic": 78.229,
+          "experience": 2.15
+        },
+        {
+          "id": "pool-014-02",
+          "group": "Rural",
+          "academic": 95.642,
+          "experience": 2.645
+        },
+        {
+          "id": "pool-014-03",
+          "group": "Urban",
+          "academic": 75.02,
+          "experience": 2.718
+        },
+        {
+          "id": "pool-014-04",
+          "group": "Rural",
+          "academic": 91.662,
+          "experience": 1.319
+        },
+        {
+          "id": "pool-014-05",
+          "group": "Urban",
+          "academic": 68.833,
+          "experience": 2.295
+        },
+        {
+          "id": "pool-014-06",
+          "group": "Urban",
+          "academic": 78.917,
+          "experience": 0.609
+        },
+        {
+          "id": "pool-014-07",
+          "group": "Urban",
+          "academic": 66.541,
+          "experience": 1.965
+        },
+        {
+          "id": "pool-014-08",
+          "group": "Rural",
+          "academic": 72.311,
+          "experience": 1.897
+        },
+        {
+          "id": "pool-014-09",
+          "group": "Rural",
+          "academic": 65.287,
+          "experience": 1.768
+        },
+        {
+          "id": "pool-014-10",
+          "group": "Rural",
+          "academic": 63.417,
+          "experience": 4.832
+        },
+        {
+          "id": "pool-014-11",
+          "group": "Rural",
+          "academic": 57.522,
+          "experience": 4.739
+        },
+        {
+          "id": "pool-014-12",
+          "group": "Urban",
+          "academic": 78.603,
+          "experience": 3.238
+        },
+        {
+          "id": "pool-014-13",
+          "group": "Urban",
+          "academic": 90.38,
+          "experience": 2.951
+        },
+        {
+          "id": "pool-014-14",
+          "group": "Urban",
+          "academic": 84.121,
+          "experience": 1.525
+        },
+        {
+          "id": "pool-014-15",
+          "group": "Urban",
+          "academic": 57.666,
+          "experience": 3.887
+        },
+        {
+          "id": "pool-014-16",
+          "group": "Rural",
+          "academic": 90.557,
+          "experience": 0.119
+        },
+        {
+          "id": "pool-014-17",
+          "group": "Urban",
+          "academic": 83.071,
+          "experience": 4.488
+        },
+        {
+          "id": "pool-014-18",
+          "group": "Urban",
+          "academic": 99.256,
+          "experience": 1.805
+        }
+      ]
+    },
+    {
+      "context": "context-015",
+      "focal": {
+        "id": "focal-015",
+        "group": "Urban",
+        "academic": 70.22,
+        "experience": 1.891
+      },
+      "pool": [
+        {
+          "id": "pool-015-00",
+          "group": "Urban",
+          "academic": 95.599,
+          "experience": 3.636
+        },
+        {
+          "id": "pool-015-01",
+          "group": "Rural",
+          "academic": 56.758,
+          "experience": 3.306
+        },
+        {
+          "id": "pool-015-02",
+          "group": "Rural",
+          "academic": 99.424,
+          "experience": 1.481
+        },
+        {
+          "id": "pool-015-03",
+          "group": "Urban",
+          "academic": 76.138,
+          "experience": 1.185
+        },
+        {
+          "id": "pool-015-04",
+          "group": "Rural",
+          "academic": 62.066,
+          "experience": 1.656
+        },
+        {
+          "id": "pool-015-05",
+          "group": "Rural",
+          "academic": 94.673,
+          "experience": 4.764
+        },
+        {
+          "id": "pool-015-06",
+          "group": "Rural",
+          "academic": 88.59,
+          "experience": 0.792
+        },
+        {
+          "id": "pool-015-07",
+          "group": "Urban",
+          "academic": 92.396,
+          "experience": 2.161
+        },
+        {
+          "id": "pool-015-08",
+          "group": "Urban",
+          "academic": 66.084,
+          "experience": 2.285
+        },
+        {
+          "id": "pool-015-09",
+          "group": "Urban",
+          "academic": 64.081,
+          "experience": 2.617
+        },
+        {
+          "id": "pool-015-10",
+          "group": "Rural",
+          "academic": 66.036,
+          "experience": 1.426
+        },
+        {
+          "id": "pool-015-11",
+          "group": "Urban",
+          "academic": 86.871,
+          "experience": 3.76
+        },
+        {
+          "id": "pool-015-12",
+          "group": "Urban",
+          "academic": 75.241,
+          "experience": 3.15
+        },
+        {
+          "id": "pool-015-13",
+          "group": "Urban",
+          "academic": 84.456,
+          "experience": 4.147
+        },
+        {
+          "id": "pool-015-14",
+          "group": "Urban",
+          "academic": 96.592,
+          "experience": 3.137
+        },
+        {
+          "id": "pool-015-15",
+          "group": "Urban",
+          "academic": 85.364,
+          "experience": 2.621
+        },
+        {
+          "id": "pool-015-16",
+          "group": "Rural",
+          "academic": 61.729,
+          "experience": 3.748
+        },
+        {
+          "id": "pool-015-17",
+          "group": "Urban",
+          "academic": 91.027,
+          "experience": 3.566
+        },
+        {
+          "id": "pool-015-18",
+          "group": "Rural",
+          "academic": 72.711,
+          "experience": 0.768
+        }
+      ]
+    },
+    {
+      "context": "context-016",
+      "focal": {
+        "id": "focal-016",
+        "group": "Urban",
+        "academic": 69.155,
+        "experience": 3.072
+      },
+      "pool": [
+        {
+          "id": "pool-016-00",
+          "group": "Urban",
+          "academic": 84.674,
+          "experience": 3.532
+        },
+        {
+          "id": "pool-016-01",
+          "group": "Rural",
+          "academic": 59.701,
+          "experience": 1.232
+        },
+        {
+          "id": "pool-016-02",
+          "group": "Urban",
+          "academic": 61.667,
+          "experience": 0.059
+        },
+        {
+          "id": "pool-016-03",
+          "group": "Rural",
+          "academic": 80.657,
+          "experience": 2.321
+        },
+        {
+          "id": "pool-016-04",
+          "group": "Urban",
+          "academic": 83.802,
+          "experience": 4.214
+        },
+        {
+          "id": "pool-016-05",
+          "group": "Urban",
+          "academic": 72.775,
+          "experience": 0.381
+        },
+        {
+          "id": "pool-016-06",
+          "group": "Urban",
+          "academic": 86.269,
+          "experience": 4.201
+        },
+        {
+          "id": "pool-016-07",
+          "group": "Rural",
+          "academic": 60.762,
+          "experience": 4.792
+        },
+        {
+          "id": "pool-016-08",
+          "group": "Urban",
+          "academic": 87.185,
+          "experience": 4.145
+        },
+        {
+          "id": "pool-016-09",
+          "group": "Rural",
+          "academic": 65.277,
+          "experience": 4.194
+        },
+        {
+          "id": "pool-016-10",
+          "group": "Urban",
+          "academic": 73.591,
+          "experience": 3.117
+        },
+        {
+          "id": "pool-016-11",
+          "group": "Urban",
+          "academic": 72.414,
+          "experience": 1.607
+        },
+        {
+          "id": "pool-016-12",
+          "group": "Urban",
+          "academic": 72.736,
+          "experience": 1.273
+        },
+        {
+          "id": "pool-016-13",
+          "group": "Urban",
+          "academic": 76.38,
+          "experience": 4.885
+        },
+        {
+          "id": "pool-016-14",
+          "group": "Urban",
+          "academic": 97.032,
+          "experience": 1.755
+        },
+        {
+          "id": "pool-016-15",
+          "group": "Urban",
+          "academic": 96.843,
+          "experience": 2.299
+        },
+        {
+          "id": "pool-016-16",
+          "group": "Urban",
+          "academic": 78.593,
+          "experience": 4.428
+        },
+        {
+          "id": "pool-016-17",
+          "group": "Urban",
+          "academic": 75.104,
+          "experience": 0.48
+        },
+        {
+          "id": "pool-016-18",
+          "group": "Urban",
+          "academic": 63.636,
+          "experience": 0.265
+        }
+      ]
+    },
+    {
+      "context": "context-017",
+      "focal": {
+        "id": "focal-017",
+        "group": "Urban",
+        "academic": 81.833,
+        "experience": 1.552
+      },
+      "pool": [
+        {
+          "id": "pool-017-00",
+          "group": "Rural",
+          "academic": 76.592,
+          "experience": 1.568
+        },
+        {
+          "id": "pool-017-01",
+          "group": "Rural",
+          "academic": 78.616,
+          "experience": 3.459
+        },
+        {
+          "id": "pool-017-02",
+          "group": "Urban",
+          "academic": 76.992,
+          "experience": 0.873
+        },
+        {
+          "id": "pool-017-03",
+          "group": "Urban",
+          "academic": 98.347,
+          "experience": 4.876
+        },
+        {
+          "id": "pool-017-04",
+          "group": "Urban",
+          "academic": 99.266,
+          "experience": 4.011
+        },
+        {
+          "id": "pool-017-05",
+          "group": "Rural",
+          "academic": 62.931,
+          "experience": 0.897
+        },
+        {
+          "id": "pool-017-06",
+          "group": "Urban",
+          "academic": 74.468,
+          "experience": 2.955
+        },
+        {
+          "id": "pool-017-07",
+          "group": "Urban",
+          "academic": 61.527,
+          "experience": 2.155
+        },
+        {
+          "id": "pool-017-08",
+          "group": "Urban",
+          "academic": 65.188,
+          "experience": 2.368
+        },
+        {
+          "id": "pool-017-09",
+          "group": "Urban",
+          "academic": 74.816,
+          "experience": 1.313
+        },
+        {
+          "id": "pool-017-10",
+          "group": "Rural",
+          "academic": 81.671,
+          "experience": 1.654
+        },
+        {
+          "id": "pool-017-11",
+          "group": "Urban",
+          "academic": 63.715,
+          "experience": 3.084
+        },
+        {
+          "id": "pool-017-12",
+          "group": "Urban",
+          "academic": 70.133,
+          "experience": 3.216
+        },
+        {
+          "id": "pool-017-13",
+          "group": "Rural",
+          "academic": 95.376,
+          "experience": 3.627
+        },
+        {
+          "id": "pool-017-14",
+          "group": "Rural",
+          "academic": 65.432,
+          "experience": 1.859
+        },
+        {
+          "id": "pool-017-15",
+          "group": "Rural",
+          "academic": 68.944,
+          "experience": 2.748
+        },
+        {
+          "id": "pool-017-16",
+          "group": "Rural",
+          "academic": 86.58,
+          "experience": 3.675
+        },
+        {
+          "id": "pool-017-17",
+          "group": "Urban",
+          "academic": 62.171,
+          "experience": 0.571
+        },
+        {
+          "id": "pool-017-18",
+          "group": "Urban",
+          "academic": 65.938,
+          "experience": 3.62
+        }
+      ]
+    },
+    {
+      "context": "context-018",
+      "focal": {
+        "id": "focal-018",
+        "group": "Urban",
+        "academic": 71.637,
+        "experience": 4.692
+      },
+      "pool": [
+        {
+          "id": "pool-018-00",
+          "group": "Rural",
+          "academic": 67.871,
+          "experience": 3.532
+        },
+        {
+          "id": "pool-018-01",
+          "group": "Rural",
+          "academic": 86.056,
+          "experience": 2.987
+        },
+        {
+          "id": "pool-018-02",
+          "group": "Urban",
+          "academic": 97.353,
+          "experience": 3.101
+        },
+        {
+          "id": "pool-018-03",
+          "group": "Urban",
+          "academic": 95.2,
+          "experience": 0.408
+        },
+        {
+          "id": "pool-018-04",
+          "group": "Rural",
+          "academic": 64.646,
+          "experience": 4.688
+        },
+        {
+          "id": "pool-018-05",
+          "group": "Rural",
+          "academic": 66.624,
+          "experience": 4.389
+        },
+        {
+          "id": "pool-018-06",
+          "group": "Rural",
+          "academic": 87.869,
+          "experience": 2.169
+        },
+        {
+          "id": "pool-018-07",
+          "group": "Rural",
+          "academic": 55.072,
+          "experience": 3.662
+        },
+        {
+          "id": "pool-018-08",
+          "group": "Urban",
+          "academic": 62.892,
+          "experience": 1.064
+        },
+        {
+          "id": "pool-018-09",
+          "group": "Urban",
+          "academic": 99.43,
+          "experience": 2.173
+        },
+        {
+          "id": "pool-018-10",
+          "group": "Urban",
+          "academic": 89.018,
+          "experience": 3.324
+        },
+        {
+          "id": "pool-018-11",
+          "group": "Rural",
+          "academic": 88.353,
+          "experience": 1.268
+        },
+        {
+          "id": "pool-018-12",
+          "group": "Rural",
+          "academic": 87.439,
+          "experience": 4.797
+        },
+        {
+          "id": "pool-018-13",
+          "group": "Rural",
+          "academic": 65.974,
+          "experience": 0.665
+        },
+        {
+          "id": "pool-018-14",
+          "group": "Rural",
+          "academic": 88.097,
+          "experience": 4.515
+        },
+        {
+          "id": "pool-018-15",
+          "group": "Urban",
+          "academic": 97.363,
+          "experience": 3.732
+        },
+        {
+          "id": "pool-018-16",
+          "group": "Rural",
+          "academic": 65.75,
+          "experience": 2.919
+        },
+        {
+          "id": "pool-018-17",
+          "group": "Urban",
+          "academic": 70.483,
+          "experience": 3.917
+        },
+        {
+          "id": "pool-018-18",
+          "group": "Rural",
+          "academic": 64.887,
+          "experience": 3.229
+        }
+      ]
+    },
+    {
+      "context": "context-019",
+      "focal": {
+        "id": "focal-019",
+        "group": "Urban",
+        "academic": 93.931,
+        "experience": 0.868
+      },
+      "pool": [
+        {
+          "id": "pool-019-00",
+          "group": "Urban",
+          "academic": 80.958,
+          "experience": 2.685
+        },
+        {
+          "id": "pool-019-01",
+          "group": "Urban",
+          "academic": 91.992,
+          "experience": 0.407
+        },
+        {
+          "id": "pool-019-02",
+          "group": "Rural",
+          "academic": 78.979,
+          "experience": 3.585
+        },
+        {
+          "id": "pool-019-03",
+          "group": "Urban",
+          "academic": 89.819,
+          "experience": 1.929
+        },
+        {
+          "id": "pool-019-04",
+          "group": "Rural",
+          "academic": 78.688,
+          "experience": 2.02
+        },
+        {
+          "id": "pool-019-05",
+          "group": "Rural",
+          "academic": 56.403,
+          "experience": 4.867
+        },
+        {
+          "id": "pool-019-06",
+          "group": "Urban",
+          "academic": 57.033,
+          "experience": 3.912
+        },
+        {
+          "id": "pool-019-07",
+          "group": "Urban",
+          "academic": 90.744,
+          "experience": 0.906
+        },
+        {
+          "id": "pool-019-08",
+          "group": "Urban",
+          "academic": 57.709,
+          "experience": 2.703
+        },
+        {
+          "id": "pool-019-09",
+          "group": "Rural",
+          "academic": 77.463,
+          "experience": 0.405
+        },
+        {
+          "id": "pool-019-10",
+          "group": "Rural",
+          "academic": 65.656,
+          "experience": 4.044
+        },
+        {
+          "id": "pool-019-11",
+          "group": "Rural",
+          "academic": 98.302,
+          "experience": 4.426
+        },
+        {
+          "id": "pool-019-12",
+          "group": "Urban",
+          "academic": 64.757,
+          "experience": 2.073
+        },
+        {
+          "id": "pool-019-13",
+          "group": "Urban",
+          "academic": 96.566,
+          "experience": 3.376
+        },
+        {
+          "id": "pool-019-14",
+          "group": "Rural",
+          "academic": 64.118,
+          "experience": 2.96
+        },
+        {
+          "id": "pool-019-15",
+          "group": "Urban",
+          "academic": 58.606,
+          "experience": 2.553
+        },
+        {
+          "id": "pool-019-16",
+          "group": "Rural",
+          "academic": 70.183,
+          "experience": 1.417
+        },
+        {
+          "id": "pool-019-17",
+          "group": "Rural",
+          "academic": 55.676,
+          "experience": 3.541
+        },
+        {
+          "id": "pool-019-18",
+          "group": "Urban",
+          "academic": 84.343,
+          "experience": 0.111
+        }
+      ]
+    },
+    {
+      "context": "context-020",
+      "focal": {
+        "id": "focal-020",
+        "group": "Urban",
+        "academic": 58.944,
+        "experience": 0.375
+      },
+      "pool": [
+        {
+          "id": "pool-020-00",
+          "group": "Urban",
+          "academic": 92.799,
+          "experience": 3.751
+        },
+        {
+          "id": "pool-020-01",
+          "group": "Rural",
+          "academic": 92.163,
+          "experience": 3.061
+        },
+        {
+          "id": "pool-020-02",
+          "group": "Urban",
+          "academic": 59.062,
+          "experience": 4.319
+        },
+        {
+          "id": "pool-020-03",
+          "group": "Urban",
+          "academic": 68.523,
+          "experience": 3.991
+        },
+        {
+          "id": "pool-020-04",
+          "group": "Urban",
+          "academic": 99.293,
+          "experience": 0.493
+        },
+        {
+          "id": "pool-020-05",
+          "group": "Urban",
+          "academic": 56.871,
+          "experience": 4.821
+        },
+        {
+          "id": "pool-020-06",
+          "group": "Urban",
+          "academic": 55.961,
+          "experience": 0.82
+        },
+        {
+          "id": "pool-020-07",
+          "group": "Rural",
+          "academic": 70.676,
+          "experience": 2.925
+        },
+        {
+          "id": "pool-020-08",
+          "group": "Urban",
+          "academic": 98.556,
+          "experience": 2.316
+        },
+        {
+          "id": "pool-020-09",
+          "group": "Urban",
+          "academic": 56.69,
+          "experience": 0.467
+        },
+        {
+          "id": "pool-020-10",
+          "group": "Rural",
+          "academic": 67.469,
+          "experience": 4.417
+        },
+        {
+          "id": "pool-020-11",
+          "group": "Rural",
+          "academic": 87.642,
+          "experience": 0.86
+        },
+        {
+          "id": "pool-020-12",
+          "group": "Urban",
+          "academic": 99.079,
+          "experience": 4.881
+        },
+        {
+          "id": "pool-020-13",
+          "group": "Urban",
+          "academic": 61.058,
+          "experience": 2.722
+        },
+        {
+          "id": "pool-020-14",
+          "group": "Rural",
+          "academic": 83.549,
+          "experience": 2.356
+        },
+        {
+          "id": "pool-020-15",
+          "group": "Rural",
+          "academic": 94.651,
+          "experience": 4.074
+        },
+        {
+          "id": "pool-020-16",
+          "group": "Urban",
+          "academic": 68.632,
+          "experience": 4.512
+        },
+        {
+          "id": "pool-020-17",
+          "group": "Urban",
+          "academic": 67.197,
+          "experience": 0.186
+        },
+        {
+          "id": "pool-020-18",
+          "group": "Urban",
+          "academic": 92.494,
+          "experience": 1.318
+        }
+      ]
+    },
+    {
+      "context": "context-021",
+      "focal": {
+        "id": "focal-021",
+        "group": "Urban",
+        "academic": 99.031,
+        "experience": 4.198
+      },
+      "pool": [
+        {
+          "id": "pool-021-00",
+          "group": "Urban",
+          "academic": 55.638,
+          "experience": 2.942
+        },
+        {
+          "id": "pool-021-01",
+          "group": "Rural",
+          "academic": 77.015,
+          "experience": 1.491
+        },
+        {
+          "id": "pool-021-02",
+          "group": "Urban",
+          "academic": 89.262,
+          "experience": 3.408
+        },
+        {
+          "id": "pool-021-03",
+          "group": "Urban",
+          "academic": 55.781,
+          "experience": 3.01
+        },
+        {
+          "id": "pool-021-04",
+          "group": "Rural",
+          "academic": 55.326,
+          "experience": 2.865
+        },
+        {
+          "id": "pool-021-05",
+          "group": "Rural",
+          "academic": 84.647,
+          "experience": 1.419
+        },
+        {
+          "id": "pool-021-06",
+          "group": "Urban",
+          "academic": 71.403,
+          "experience": 1.847
+        },
+        {
+          "id": "pool-021-07",
+          "group": "Rural",
+          "academic": 78.589,
+          "experience": 3.844
+        },
+        {
+          "id": "pool-021-08",
+          "group": "Rural",
+          "academic": 81.928,
+          "experience": 2.242
+        },
+        {
+          "id": "pool-021-09",
+          "group": "Rural",
+          "academic": 58.285,
+          "experience": 4.696
+        },
+        {
+          "id": "pool-021-10",
+          "group": "Rural",
+          "academic": 90.185,
+          "experience": 3.607
+        },
+        {
+          "id": "pool-021-11",
+          "group": "Rural",
+          "academic": 77.071,
+          "experience": 2.493
+        },
+        {
+          "id": "pool-021-12",
+          "group": "Rural",
+          "academic": 62.838,
+          "experience": 4.429
+        },
+        {
+          "id": "pool-021-13",
+          "group": "Urban",
+          "academic": 70.837,
+          "experience": 1.148
+        },
+        {
+          "id": "pool-021-14",
+          "group": "Urban",
+          "academic": 66.85,
+          "experience": 0.166
+        },
+        {
+          "id": "pool-021-15",
+          "group": "Urban",
+          "academic": 79.783,
+          "experience": 0.289
+        },
+        {
+          "id": "pool-021-16",
+          "group": "Urban",
+          "academic": 92.372,
+          "experience": 2.842
+        },
+        {
+          "id": "pool-021-17",
+          "group": "Urban",
+          "academic": 92.292,
+          "experience": 3.151
+        },
+        {
+          "id": "pool-021-18",
+          "group": "Rural",
+          "academic": 83.221,
+          "experience": 0.546
+        }
+      ]
+    },
+    {
+      "context": "context-022",
+      "focal": {
+        "id": "focal-022",
+        "group": "Urban",
+        "academic": 90.62,
+        "experience": 4.284
+      },
+      "pool": [
+        {
+          "id": "pool-022-00",
+          "group": "Rural",
+          "academic": 56.66,
+          "experience": 1.618
+        },
+        {
+          "id": "pool-022-01",
+          "group": "Urban",
+          "academic": 83.362,
+          "experience": 1.126
+        },
+        {
+          "id": "pool-022-02",
+          "group": "Rural",
+          "academic": 96.425,
+          "experience": 4.977
+        },
+        {
+          "id": "pool-022-03",
+          "group": "Urban",
+          "academic": 93.332,
+          "experience": 3.113
+        },
+        {
+          "id": "pool-022-04",
+          "group": "Rural",
+          "academic": 87.404,
+          "experience": 4.608
+        },
+        {
+          "id": "pool-022-05",
+          "group": "Rural",
+          "academic": 79.203,
+          "experience": 4.135
+        },
+        {
+          "id": "pool-022-06",
+          "group": "Rural",
+          "academic": 81.053,
+          "experience": 3.751
+        },
+        {
+          "id": "pool-022-07",
+          "group": "Urban",
+          "academic": 84.837,
+          "experience": 0.215
+        },
+        {
+          "id": "pool-022-08",
+          "group": "Urban",
+          "academic": 90.476,
+          "experience": 4.475
+        },
+        {
+          "id": "pool-022-09",
+          "group": "Urban",
+          "academic": 92.763,
+          "experience": 3.277
+        },
+        {
+          "id": "pool-022-10",
+          "group": "Rural",
+          "academic": 94.603,
+          "experience": 0.276
+        },
+        {
+          "id": "pool-022-11",
+          "group": "Rural",
+          "academic": 60.53,
+          "experience": 4.322
+        },
+        {
+          "id": "pool-022-12",
+          "group": "Rural",
+          "academic": 78.073,
+          "experience": 3.291
+        },
+        {
+          "id": "pool-022-13",
+          "group": "Rural",
+          "academic": 86.629,
+          "experience": 1.118
+        },
+        {
+          "id": "pool-022-14",
+          "group": "Rural",
+          "academic": 69.535,
+          "experience": 4.221
+        },
+        {
+          "id": "pool-022-15",
+          "group": "Rural",
+          "academic": 95.853,
+          "experience": 2.853
+        },
+        {
+          "id": "pool-022-16",
+          "group": "Urban",
+          "academic": 70.241,
+          "experience": 3.006
+        },
+        {
+          "id": "pool-022-17",
+          "group": "Rural",
+          "academic": 77.837,
+          "experience": 1.537
+        },
+        {
+          "id": "pool-022-18",
+          "group": "Rural",
+          "academic": 94.522,
+          "experience": 2.19
+        }
+      ]
+    },
+    {
+      "context": "context-023",
+      "focal": {
+        "id": "focal-023",
+        "group": "Urban",
+        "academic": 86.138,
+        "experience": 1.07
+      },
+      "pool": [
+        {
+          "id": "pool-023-00",
+          "group": "Urban",
+          "academic": 85.914,
+          "experience": 3.858
+        },
+        {
+          "id": "pool-023-01",
+          "group": "Urban",
+          "academic": 77.36,
+          "experience": 4.244
+        },
+        {
+          "id": "pool-023-02",
+          "group": "Rural",
+          "academic": 86.506,
+          "experience": 4.38
+        },
+        {
+          "id": "pool-023-03",
+          "group": "Rural",
+          "academic": 96.378,
+          "experience": 2.801
+        },
+        {
+          "id": "pool-023-04",
+          "group": "Rural",
+          "academic": 74.152,
+          "experience": 0.74
+        },
+        {
+          "id": "pool-023-05",
+          "group": "Rural",
+          "academic": 74.378,
+          "experience": 0.469
+        },
+        {
+          "id": "pool-023-06",
+          "group": "Rural",
+          "academic": 68.586,
+          "experience": 4.353
+        },
+        {
+          "id": "pool-023-07",
+          "group": "Rural",
+          "academic": 70.26,
+          "experience": 3.662
+        },
+        {
+          "id": "pool-023-08",
+          "group": "Urban",
+          "academic": 92.287,
+          "experience": 3.655
+        },
+        {
+          "id": "pool-023-09",
+          "group": "Rural",
+          "academic": 59.314,
+          "experience": 1.503
+        },
+        {
+          "id": "pool-023-10",
+          "group": "Rural",
+          "academic": 72.211,
+          "experience": 2.972
+        },
+        {
+          "id": "pool-023-11",
+          "group": "Rural",
+          "academic": 59.6,
+          "experience": 2.088
+        },
+        {
+          "id": "pool-023-12",
+          "group": "Rural",
+          "academic": 95.223,
+          "experience": 1.721
+        },
+        {
+          "id": "pool-023-13",
+          "group": "Rural",
+          "academic": 58.427,
+          "experience": 1.487
+        },
+        {
+          "id": "pool-023-14",
+          "group": "Urban",
+          "academic": 92.325,
+          "experience": 4.914
+        },
+        {
+          "id": "pool-023-15",
+          "group": "Urban",
+          "academic": 59.782,
+          "experience": 1.276
+        },
+        {
+          "id": "pool-023-16",
+          "group": "Rural",
+          "academic": 57.926,
+          "experience": 3.038
+        },
+        {
+          "id": "pool-023-17",
+          "group": "Rural",
+          "academic": 63.331,
+          "experience": 3.829
+        },
+        {
+          "id": "pool-023-18",
+          "group": "Urban",
+          "academic": 92.416,
+          "experience": 2.069
+        }
+      ]
+    },
+    {
+      "context": "context-024",
+      "focal": {
+        "id": "focal-024",
+        "group": "Urban",
+        "academic": 87.107,
+        "experience": 0.76
+      },
+      "pool": [
+        {
+          "id": "pool-024-00",
+          "group": "Urban",
+          "academic": 67.293,
+          "experience": 2.488
+        },
+        {
+          "id": "pool-024-01",
+          "group": "Rural",
+          "academic": 87.746,
+          "experience": 3.934
+        },
+        {
+          "id": "pool-024-02",
+          "group": "Urban",
+          "academic": 98.855,
+          "experience": 4.138
+        },
+        {
+          "id": "pool-024-03",
+          "group": "Urban",
+          "academic": 69.881,
+          "experience": 0.262
+        },
+        {
+          "id": "pool-024-04",
+          "group": "Urban",
+          "academic": 94.258,
+          "experience": 3.339
+        },
+        {
+          "id": "pool-024-05",
+          "group": "Urban",
+          "academic": 76.109,
+          "experience": 2.022
+        },
+        {
+          "id": "pool-024-06",
+          "group": "Urban",
+          "academic": 80.843,
+          "experience": 0.759
+        },
+        {
+          "id": "pool-024-07",
+          "group": "Urban",
+          "academic": 96.398,
+          "experience": 2.363
+        },
+        {
+          "id": "pool-024-08",
+          "group": "Urban",
+          "academic": 84.161,
+          "experience": 3.504
+        },
+        {
+          "id": "pool-024-09",
+          "group": "Urban",
+          "academic": 97.897,
+          "experience": 1.568
+        },
+        {
+          "id": "pool-024-10",
+          "group": "Rural",
+          "academic": 70.538,
+          "experience": 3.318
+        },
+        {
+          "id": "pool-024-11",
+          "group": "Urban",
+          "academic": 74.273,
+          "experience": 1.285
+        },
+        {
+          "id": "pool-024-12",
+          "group": "Urban",
+          "academic": 61.552,
+          "experience": 4.46
+        },
+        {
+          "id": "pool-024-13",
+          "group": "Rural",
+          "academic": 86.701,
+          "experience": 2.104
+        },
+        {
+          "id": "pool-024-14",
+          "group": "Urban",
+          "academic": 65.734,
+          "experience": 1.174
+        },
+        {
+          "id": "pool-024-15",
+          "group": "Rural",
+          "academic": 67.464,
+          "experience": 2.645
+        },
+        {
+          "id": "pool-024-16",
+          "group": "Urban",
+          "academic": 72.64,
+          "experience": 2.048
+        },
+        {
+          "id": "pool-024-17",
+          "group": "Urban",
+          "academic": 76.973,
+          "experience": 0.141
+        },
+        {
+          "id": "pool-024-18",
+          "group": "Rural",
+          "academic": 71.226,
+          "experience": 4.288
+        }
+      ]
+    },
+    {
+      "context": "context-025",
+      "focal": {
+        "id": "focal-025",
+        "group": "Urban",
+        "academic": 89.772,
+        "experience": 3.972
+      },
+      "pool": [
+        {
+          "id": "pool-025-00",
+          "group": "Urban",
+          "academic": 71.189,
+          "experience": 3.922
+        },
+        {
+          "id": "pool-025-01",
+          "group": "Urban",
+          "academic": 64.91,
+          "experience": 2.693
+        },
+        {
+          "id": "pool-025-02",
+          "group": "Rural",
+          "academic": 88.029,
+          "experience": 1.939
+        },
+        {
+          "id": "pool-025-03",
+          "group": "Rural",
+          "academic": 71.995,
+          "experience": 1.023
+        },
+        {
+          "id": "pool-025-04",
+          "group": "Urban",
+          "academic": 76.626,
+          "experience": 2.665
+        },
+        {
+          "id": "pool-025-05",
+          "group": "Rural",
+          "academic": 79.809,
+          "experience": 0.535
+        },
+        {
+          "id": "pool-025-06",
+          "group": "Urban",
+          "academic": 55.848,
+          "experience": 4.58
+        },
+        {
+          "id": "pool-025-07",
+          "group": "Urban",
+          "academic": 87.322,
+          "experience": 4.128
+        },
+        {
+          "id": "pool-025-08",
+          "group": "Rural",
+          "academic": 94.158,
+          "experience": 2.933
+        },
+        {
+          "id": "pool-025-09",
+          "group": "Urban",
+          "academic": 57.563,
+          "experience": 2.358
+        },
+        {
+          "id": "pool-025-10",
+          "group": "Urban",
+          "academic": 86.626,
+          "experience": 4.856
+        },
+        {
+          "id": "pool-025-11",
+          "group": "Rural",
+          "academic": 72.488,
+          "experience": 3.665
+        },
+        {
+          "id": "pool-025-12",
+          "group": "Urban",
+          "academic": 93.07,
+          "experience": 3.346
+        },
+        {
+          "id": "pool-025-13",
+          "group": "Urban",
+          "academic": 74.662,
+          "experience": 2.14
+        },
+        {
+          "id": "pool-025-14",
+          "group": "Rural",
+          "academic": 64.568,
+          "experience": 2.135
+        },
+        {
+          "id": "pool-025-15",
+          "group": "Urban",
+          "academic": 88.057,
+          "experience": 2.148
+        },
+        {
+          "id": "pool-025-16",
+          "group": "Urban",
+          "academic": 77.389,
+          "experience": 3.144
+        },
+        {
+          "id": "pool-025-17",
+          "group": "Rural",
+          "academic": 64.477,
+          "experience": 3.827
+        },
+        {
+          "id": "pool-025-18",
+          "group": "Urban",
+          "academic": 55.772,
+          "experience": 0.138
+        }
+      ]
+    },
+    {
+      "context": "context-026",
+      "focal": {
+        "id": "focal-026",
+        "group": "Urban",
+        "academic": 77.7,
+        "experience": 2.39
+      },
+      "pool": [
+        {
+          "id": "pool-026-00",
+          "group": "Rural",
+          "academic": 93.208,
+          "experience": 1.685
+        },
+        {
+          "id": "pool-026-01",
+          "group": "Rural",
+          "academic": 97.167,
+          "experience": 1.494
+        },
+        {
+          "id": "pool-026-02",
+          "group": "Rural",
+          "academic": 72.694,
+          "experience": 0.249
+        },
+        {
+          "id": "pool-026-03",
+          "group": "Rural",
+          "academic": 56.831,
+          "experience": 2.247
+        },
+        {
+          "id": "pool-026-04",
+          "group": "Urban",
+          "academic": 97.976,
+          "experience": 1.846
+        },
+        {
+          "id": "pool-026-05",
+          "group": "Rural",
+          "academic": 84.102,
+          "experience": 0.7
+        },
+        {
+          "id": "pool-026-06",
+          "group": "Urban",
+          "academic": 95.748,
+          "experience": 3.063
+        },
+        {
+          "id": "pool-026-07",
+          "group": "Rural",
+          "academic": 66.005,
+          "experience": 4.938
+        },
+        {
+          "id": "pool-026-08",
+          "group": "Urban",
+          "academic": 68.739,
+          "experience": 1.041
+        },
+        {
+          "id": "pool-026-09",
+          "group": "Urban",
+          "academic": 78.485,
+          "experience": 0.005
+        },
+        {
+          "id": "pool-026-10",
+          "group": "Rural",
+          "academic": 79.279,
+          "experience": 0.614
+        },
+        {
+          "id": "pool-026-11",
+          "group": "Rural",
+          "academic": 88.636,
+          "experience": 0.255
+        },
+        {
+          "id": "pool-026-12",
+          "group": "Urban",
+          "academic": 73.264,
+          "experience": 1.38
+        },
+        {
+          "id": "pool-026-13",
+          "group": "Rural",
+          "academic": 75.22,
+          "experience": 1.43
+        },
+        {
+          "id": "pool-026-14",
+          "group": "Rural",
+          "academic": 70.57,
+          "experience": 3.556
+        },
+        {
+          "id": "pool-026-15",
+          "group": "Urban",
+          "academic": 84.709,
+          "experience": 4.606
+        },
+        {
+          "id": "pool-026-16",
+          "group": "Rural",
+          "academic": 58.219,
+          "experience": 3.604
+        },
+        {
+          "id": "pool-026-17",
+          "group": "Urban",
+          "academic": 56.035,
+          "experience": 3.871
+        },
+        {
+          "id": "pool-026-18",
+          "group": "Rural",
+          "academic": 58.455,
+          "experience": 3.59
+        }
+      ]
+    },
+    {
+      "context": "context-027",
+      "focal": {
+        "id": "focal-027",
+        "group": "Urban",
+        "academic": 92.365,
+        "experience": 1.803
+      },
+      "pool": [
+        {
+          "id": "pool-027-00",
+          "group": "Urban",
+          "academic": 91.65,
+          "experience": 3.409
+        },
+        {
+          "id": "pool-027-01",
+          "group": "Rural",
+          "academic": 64.788,
+          "experience": 3.622
+        },
+        {
+          "id": "pool-027-02",
+          "group": "Rural",
+          "academic": 81.873,
+          "experience": 0.584
+        },
+        {
+          "id": "pool-027-03",
+          "group": "Rural",
+          "academic": 73.649,
+          "experience": 2.322
+        },
+        {
+          "id": "pool-027-04",
+          "group": "Urban",
+          "academic": 55.683,
+          "experience": 3.243
+        },
+        {
+          "id": "pool-027-05",
+          "group": "Rural",
+          "academic": 99.907,
+          "experience": 2.639
+        },
+        {
+          "id": "pool-027-06",
+          "group": "Rural",
+          "academic": 77.736,
+          "experience": 0.242
+        },
+        {
+          "id": "pool-027-07",
+          "group": "Urban",
+          "academic": 61.215,
+          "experience": 0.478
+        },
+        {
+          "id": "pool-027-08",
+          "group": "Urban",
+          "academic": 91.872,
+          "experience": 0.352
+        },
+        {
+          "id": "pool-027-09",
+          "group": "Rural",
+          "academic": 59.142,
+          "experience": 1.4
+        },
+        {
+          "id": "pool-027-10",
+          "group": "Rural",
+          "academic": 94.233,
+          "experience": 3.499
+        },
+        {
+          "id": "pool-027-11",
+          "group": "Rural",
+          "academic": 63.09,
+          "experience": 2.722
+        },
+        {
+          "id": "pool-027-12",
+          "group": "Rural",
+          "academic": 73.883,
+          "experience": 2.399
+        },
+        {
+          "id": "pool-027-13",
+          "group": "Rural",
+          "academic": 55.642,
+          "experience": 3.52
+        },
+        {
+          "id": "pool-027-14",
+          "group": "Rural",
+          "academic": 61.308,
+          "experience": 0.878
+        },
+        {
+          "id": "pool-027-15",
+          "group": "Rural",
+          "academic": 92.032,
+          "experience": 4.76
+        },
+        {
+          "id": "pool-027-16",
+          "group": "Urban",
+          "academic": 97.324,
+          "experience": 4.203
+        },
+        {
+          "id": "pool-027-17",
+          "group": "Urban",
+          "academic": 69.039,
+          "experience": 3.815
+        },
+        {
+          "id": "pool-027-18",
+          "group": "Rural",
+          "academic": 67.344,
+          "experience": 0.214
+        }
+      ]
+    },
+    {
+      "context": "context-028",
+      "focal": {
+        "id": "focal-028",
+        "group": "Urban",
+        "academic": 92.381,
+        "experience": 0.956
+      },
+      "pool": [
+        {
+          "id": "pool-028-00",
+          "group": "Urban",
+          "academic": 78.574,
+          "experience": 0.484
+        },
+        {
+          "id": "pool-028-01",
+          "group": "Urban",
+          "academic": 72.732,
+          "experience": 2.924
+        },
+        {
+          "id": "pool-028-02",
+          "group": "Urban",
+          "academic": 65.22,
+          "experience": 2.188
+        },
+        {
+          "id": "pool-028-03",
+          "group": "Rural",
+          "academic": 82.889,
+          "experience": 2.391
+        },
+        {
+          "id": "pool-028-04",
+          "group": "Urban",
+          "academic": 82.185,
+          "experience": 2.703
+        },
+        {
+          "id": "pool-028-05",
+          "group": "Rural",
+          "academic": 60.034,
+          "experience": 4.409
+        },
+        {
+          "id": "pool-028-06",
+          "group": "Urban",
+          "academic": 86.515,
+          "experience": 4.94
+        },
+        {
+          "id": "pool-028-07",
+          "group": "Urban",
+          "academic": 95.485,
+          "experience": 2.937
+        },
+        {
+          "id": "pool-028-08",
+          "group": "Urban",
+          "academic": 60.531,
+          "experience": 3.327
+        },
+        {
+          "id": "pool-028-09",
+          "group": "Rural",
+          "academic": 71.344,
+          "experience": 3.074
+        },
+        {
+          "id": "pool-028-10",
+          "group": "Urban",
+          "academic": 57.821,
+          "experience": 4.289
+        },
+        {
+          "id": "pool-028-11",
+          "group": "Rural",
+          "academic": 84.059,
+          "experience": 0.002
+        },
+        {
+          "id": "pool-028-12",
+          "group": "Urban",
+          "academic": 91.055,
+          "experience": 1.617
+        },
+        {
+          "id": "pool-028-13",
+          "group": "Rural",
+          "academic": 64.739,
+          "experience": 1.799
+        },
+        {
+          "id": "pool-028-14",
+          "group": "Urban",
+          "academic": 95.498,
+          "experience": 3.387
+        },
+        {
+          "id": "pool-028-15",
+          "group": "Urban",
+          "academic": 76.326,
+          "experience": 1.463
+        },
+        {
+          "id": "pool-028-16",
+          "group": "Urban",
+          "academic": 82.064,
+          "experience": 2.985
+        },
+        {
+          "id": "pool-028-17",
+          "group": "Rural",
+          "academic": 58.565,
+          "experience": 3.587
+        },
+        {
+          "id": "pool-028-18",
+          "group": "Rural",
+          "academic": 62.066,
+          "experience": 0.063
+        }
+      ]
+    },
+    {
+      "context": "context-029",
+      "focal": {
+        "id": "focal-029",
+        "group": "Urban",
+        "academic": 98.975,
+        "experience": 0.1
+      },
+      "pool": [
+        {
+          "id": "pool-029-00",
+          "group": "Urban",
+          "academic": 91.159,
+          "experience": 2.761
+        },
+        {
+          "id": "pool-029-01",
+          "group": "Rural",
+          "academic": 62.642,
+          "experience": 1.843
+        },
+        {
+          "id": "pool-029-02",
+          "group": "Rural",
+          "academic": 65.621,
+          "experience": 3.44
+        },
+        {
+          "id": "pool-029-03",
+          "group": "Rural",
+          "academic": 58.202,
+          "experience": 3.286
+        },
+        {
+          "id": "pool-029-04",
+          "group": "Urban",
+          "academic": 94.417,
+          "experience": 2.077
+        },
+        {
+          "id": "pool-029-05",
+          "group": "Urban",
+          "academic": 66.584,
+          "experience": 1.287
+        },
+        {
+          "id": "pool-029-06",
+          "group": "Urban",
+          "academic": 91.801,
+          "experience": 2.851
+        },
+        {
+          "id": "pool-029-07",
+          "group": "Rural",
+          "academic": 65.286,
+          "experience": 2.337
+        },
+        {
+          "id": "pool-029-08",
+          "group": "Rural",
+          "academic": 79.8,
+          "experience": 0.249
+        },
+        {
+          "id": "pool-029-09",
+          "group": "Rural",
+          "academic": 91.429,
+          "experience": 0.739
+        },
+        {
+          "id": "pool-029-10",
+          "group": "Rural",
+          "academic": 68.328,
+          "experience": 2.682
+        },
+        {
+          "id": "pool-029-11",
+          "group": "Urban",
+          "academic": 57.996,
+          "experience": 1.041
+        },
+        {
+          "id": "pool-029-12",
+          "group": "Rural",
+          "academic": 82.065,
+          "experience": 3.408
+        },
+        {
+          "id": "pool-029-13",
+          "group": "Rural",
+          "academic": 59.996,
+          "experience": 1.384
+        },
+        {
+          "id": "pool-029-14",
+          "group": "Urban",
+          "academic": 80.84,
+          "experience": 4.827
+        },
+        {
+          "id": "pool-029-15",
+          "group": "Urban",
+          "academic": 75.642,
+          "experience": 3.679
+        },
+        {
+          "id": "pool-029-16",
+          "group": "Rural",
+          "academic": 87.751,
+          "experience": 0.662
+        },
+        {
+          "id": "pool-029-17",
+          "group": "Rural",
+          "academic": 62.726,
+          "experience": 4.708
+        },
+        {
+          "id": "pool-029-18",
+          "group": "Rural",
+          "academic": 68.272,
+          "experience": 4.164
+        }
+      ]
+    },
+    {
+      "context": "context-030",
+      "focal": {
+        "id": "focal-030",
+        "group": "Urban",
+        "academic": 81.183,
+        "experience": 3.436
+      },
+      "pool": [
+        {
+          "id": "pool-030-00",
+          "group": "Rural",
+          "academic": 83.549,
+          "experience": 3.927
+        },
+        {
+          "id": "pool-030-01",
+          "group": "Rural",
+          "academic": 86.783,
+          "experience": 2.054
+        },
+        {
+          "id": "pool-030-02",
+          "group": "Rural",
+          "academic": 69.534,
+          "experience": 0.417
+        },
+        {
+          "id": "pool-030-03",
+          "group": "Urban",
+          "academic": 86.874,
+          "experience": 4.886
+        },
+        {
+          "id": "pool-030-04",
+          "group": "Urban",
+          "academic": 79.937,
+          "experience": 3.582
+        },
+        {
+          "id": "pool-030-05",
+          "group": "Urban",
+          "academic": 66.972,
+          "experience": 1.881
+        },
+        {
+          "id": "pool-030-06",
+          "group": "Urban",
+          "academic": 92.021,
+          "experience": 2.185
+        },
+        {
+          "id": "pool-030-07",
+          "group": "Urban",
+          "academic": 81.411,
+          "experience": 0.156
+        },
+        {
+          "id": "pool-030-08",
+          "group": "Rural",
+          "academic": 67.634,
+          "experience": 3.26
+        },
+        {
+          "id": "pool-030-09",
+          "group": "Rural",
+          "academic": 84.85,
+          "experience": 3.749
+        },
+        {
+          "id": "pool-030-10",
+          "group": "Rural",
+          "academic": 95.871,
+          "experience": 4.576
+        },
+        {
+          "id": "pool-030-11",
+          "group": "Rural",
+          "academic": 62.8,
+          "experience": 2.34
+        },
+        {
+          "id": "pool-030-12",
+          "group": "Rural",
+          "academic": 97.548,
+          "experience": 4.148
+        },
+        {
+          "id": "pool-030-13",
+          "group": "Urban",
+          "academic": 67.485,
+          "experience": 0.066
+        },
+        {
+          "id": "pool-030-14",
+          "group": "Urban",
+          "academic": 55.969,
+          "experience": 4.152
+        },
+        {
+          "id": "pool-030-15",
+          "group": "Rural",
+          "academic": 61.419,
+          "experience": 4.291
+        },
+        {
+          "id": "pool-030-16",
+          "group": "Urban",
+          "academic": 57.605,
+          "experience": 0.79
+        },
+        {
+          "id": "pool-030-17",
+          "group": "Urban",
+          "academic": 64.282,
+          "experience": 3.241
+        },
+        {
+          "id": "pool-030-18",
+          "group": "Urban",
+          "academic": 70.887,
+          "experience": 4.904
+        }
+      ]
+    },
+    {
+      "context": "context-031",
+      "focal": {
+        "id": "focal-031",
+        "group": "Urban",
+        "academic": 60.84,
+        "experience": 1.598
+      },
+      "pool": [
+        {
+          "id": "pool-031-00",
+          "group": "Urban",
+          "academic": 97.466,
+          "experience": 4.544
+        },
+        {
+          "id": "pool-031-01",
+          "group": "Urban",
+          "academic": 88.721,
+          "experience": 3.786
+        },
+        {
+          "id": "pool-031-02",
+          "group": "Rural",
+          "academic": 87.043,
+          "experience": 3.29
+        },
+        {
+          "id": "pool-031-03",
+          "group": "Urban",
+          "academic": 82.074,
+          "experience": 1.613
+        },
+        {
+          "id": "pool-031-04",
+          "group": "Rural",
+          "academic": 81.561,
+          "experience": 3.891
+        },
+        {
+          "id": "pool-031-05",
+          "group": "Rural",
+          "academic": 71.455,
+          "experience": 4.05
+        },
+        {
+          "id": "pool-031-06",
+          "group": "Rural",
+          "academic": 72.85,
+          "experience": 0.267
+        },
+        {
+          "id": "pool-031-07",
+          "group": "Urban",
+          "academic": 73.118,
+          "experience": 2.236
+        },
+        {
+          "id": "pool-031-08",
+          "group": "Rural",
+          "academic": 92.641,
+          "experience": 3.593
+        },
+        {
+          "id": "pool-031-09",
+          "group": "Rural",
+          "academic": 74.156,
+          "experience": 0.177
+        },
+        {
+          "id": "pool-031-10",
+          "group": "Rural",
+          "academic": 82.606,
+          "experience": 4.296
+        },
+        {
+          "id": "pool-031-11",
+          "group": "Urban",
+          "academic": 91.453,
+          "experience": 3.413
+        },
+        {
+          "id": "pool-031-12",
+          "group": "Rural",
+          "academic": 94.681,
+          "experience": 4.078
+        },
+        {
+          "id": "pool-031-13",
+          "group": "Urban",
+          "academic": 65.21,
+          "experience": 2.014
+        },
+        {
+          "id": "pool-031-14",
+          "group": "Urban",
+          "academic": 66.536,
+          "experience": 1.408
+        },
+        {
+          "id": "pool-031-15",
+          "group": "Urban",
+          "academic": 75.465,
+          "experience": 4.222
+        },
+        {
+          "id": "pool-031-16",
+          "group": "Rural",
+          "academic": 65.293,
+          "experience": 3.314
+        },
+        {
+          "id": "pool-031-17",
+          "group": "Urban",
+          "academic": 91.269,
+          "experience": 2.867
+        },
+        {
+          "id": "pool-031-18",
+          "group": "Urban",
+          "academic": 94.68,
+          "experience": 0.342
+        }
+      ]
+    },
+    {
+      "context": "context-032",
+      "focal": {
+        "id": "focal-032",
+        "group": "Urban",
+        "academic": 67.027,
+        "experience": 1.393
+      },
+      "pool": [
+        {
+          "id": "pool-032-00",
+          "group": "Urban",
+          "academic": 80.179,
+          "experience": 0.994
+        },
+        {
+          "id": "pool-032-01",
+          "group": "Urban",
+          "academic": 88.664,
+          "experience": 0.896
+        },
+        {
+          "id": "pool-032-02",
+          "group": "Urban",
+          "academic": 84.608,
+          "experience": 3.035
+        },
+        {
+          "id": "pool-032-03",
+          "group": "Urban",
+          "academic": 92.297,
+          "experience": 4.767
+        },
+        {
+          "id": "pool-032-04",
+          "group": "Urban",
+          "academic": 71.243,
+          "experience": 2.485
+        },
+        {
+          "id": "pool-032-05",
+          "group": "Urban",
+          "academic": 70.751,
+          "experience": 2.903
+        },
+        {
+          "id": "pool-032-06",
+          "group": "Urban",
+          "academic": 64.904,
+          "experience": 0.666
+        },
+        {
+          "id": "pool-032-07",
+          "group": "Urban",
+          "academic": 95.286,
+          "experience": 2.501
+        },
+        {
+          "id": "pool-032-08",
+          "group": "Urban",
+          "academic": 55.731,
+          "experience": 3.837
+        },
+        {
+          "id": "pool-032-09",
+          "group": "Urban",
+          "academic": 97.614,
+          "experience": 3.926
+        },
+        {
+          "id": "pool-032-10",
+          "group": "Urban",
+          "academic": 60.228,
+          "experience": 4.912
+        },
+        {
+          "id": "pool-032-11",
+          "group": "Rural",
+          "academic": 79.186,
+          "experience": 4.833
+        },
+        {
+          "id": "pool-032-12",
+          "group": "Urban",
+          "academic": 56.771,
+          "experience": 2.742
+        },
+        {
+          "id": "pool-032-13",
+          "group": "Urban",
+          "academic": 75.844,
+          "experience": 4.755
+        },
+        {
+          "id": "pool-032-14",
+          "group": "Urban",
+          "academic": 94.461,
+          "experience": 4.234
+        },
+        {
+          "id": "pool-032-15",
+          "group": "Rural",
+          "academic": 73.144,
+          "experience": 2.173
+        },
+        {
+          "id": "pool-032-16",
+          "group": "Rural",
+          "academic": 67.832,
+          "experience": 1.892
+        },
+        {
+          "id": "pool-032-17",
+          "group": "Rural",
+          "academic": 66.53,
+          "experience": 4.185
+        },
+        {
+          "id": "pool-032-18",
+          "group": "Rural",
+          "academic": 78.993,
+          "experience": 4.367
+        }
+      ]
+    },
+    {
+      "context": "context-033",
+      "focal": {
+        "id": "focal-033",
+        "group": "Urban",
+        "academic": 82.876,
+        "experience": 0.43
+      },
+      "pool": [
+        {
+          "id": "pool-033-00",
+          "group": "Rural",
+          "academic": 90.963,
+          "experience": 3.916
+        },
+        {
+          "id": "pool-033-01",
+          "group": "Urban",
+          "academic": 96.842,
+          "experience": 4.801
+        },
+        {
+          "id": "pool-033-02",
+          "group": "Urban",
+          "academic": 92.961,
+          "experience": 1.242
+        },
+        {
+          "id": "pool-033-03",
+          "group": "Urban",
+          "academic": 62.493,
+          "experience": 3.299
+        },
+        {
+          "id": "pool-033-04",
+          "group": "Urban",
+          "academic": 55.535,
+          "experience": 0.458
+        },
+        {
+          "id": "pool-033-05",
+          "group": "Urban",
+          "academic": 90.586,
+          "experience": 4.386
+        },
+        {
+          "id": "pool-033-06",
+          "group": "Urban",
+          "academic": 81.655,
+          "experience": 0.858
+        },
+        {
+          "id": "pool-033-07",
+          "group": "Urban",
+          "academic": 68.727,
+          "experience": 0.953
+        },
+        {
+          "id": "pool-033-08",
+          "group": "Rural",
+          "academic": 56.541,
+          "experience": 0.097
+        },
+        {
+          "id": "pool-033-09",
+          "group": "Urban",
+          "academic": 82.15,
+          "experience": 3.99
+        },
+        {
+          "id": "pool-033-10",
+          "group": "Urban",
+          "academic": 73.235,
+          "experience": 1.585
+        },
+        {
+          "id": "pool-033-11",
+          "group": "Urban",
+          "academic": 90.826,
+          "experience": 0.288
+        },
+        {
+          "id": "pool-033-12",
+          "group": "Rural",
+          "academic": 96.557,
+          "experience": 0.05
+        },
+        {
+          "id": "pool-033-13",
+          "group": "Urban",
+          "academic": 80.229,
+          "experience": 1.614
+        },
+        {
+          "id": "pool-033-14",
+          "group": "Rural",
+          "academic": 68.907,
+          "experience": 1.347
+        },
+        {
+          "id": "pool-033-15",
+          "group": "Urban",
+          "academic": 62.492,
+          "experience": 0.059
+        },
+        {
+          "id": "pool-033-16",
+          "group": "Rural",
+          "academic": 57.706,
+          "experience": 1.064
+        },
+        {
+          "id": "pool-033-17",
+          "group": "Urban",
+          "academic": 84.684,
+          "experience": 2.919
+        },
+        {
+          "id": "pool-033-18",
+          "group": "Urban",
+          "academic": 82.206,
+          "experience": 4.248
+        }
+      ]
+    },
+    {
+      "context": "context-034",
+      "focal": {
+        "id": "focal-034",
+        "group": "Urban",
+        "academic": 63.587,
+        "experience": 3.505
+      },
+      "pool": [
+        {
+          "id": "pool-034-00",
+          "group": "Rural",
+          "academic": 98.539,
+          "experience": 1.433
+        },
+        {
+          "id": "pool-034-01",
+          "group": "Urban",
+          "academic": 93.436,
+          "experience": 0.245
+        },
+        {
+          "id": "pool-034-02",
+          "group": "Rural",
+          "academic": 80.809,
+          "experience": 3.901
+        },
+        {
+          "id": "pool-034-03",
+          "group": "Urban",
+          "academic": 83.055,
+          "experience": 1.623
+        },
+        {
+          "id": "pool-034-04",
+          "group": "Urban",
+          "academic": 85.836,
+          "experience": 0.24
+        },
+        {
+          "id": "pool-034-05",
+          "group": "Urban",
+          "academic": 75.03,
+          "experience": 0.59
+        },
+        {
+          "id": "pool-034-06",
+          "group": "Urban",
+          "academic": 60.722,
+          "experience": 1.467
+        },
+        {
+          "id": "pool-034-07",
+          "group": "Urban",
+          "academic": 63.488,
+          "experience": 4.588
+        },
+        {
+          "id": "pool-034-08",
+          "group": "Urban",
+          "academic": 96.267,
+          "experience": 4.65
+        },
+        {
+          "id": "pool-034-09",
+          "group": "Urban",
+          "academic": 58.318,
+          "experience": 0.249
+        },
+        {
+          "id": "pool-034-10",
+          "group": "Urban",
+          "academic": 82.293,
+          "experience": 3.643
+        },
+        {
+          "id": "pool-034-11",
+          "group": "Urban",
+          "academic": 85.702,
+          "experience": 3.848
+        },
+        {
+          "id": "pool-034-12",
+          "group": "Rural",
+          "academic": 60.562,
+          "experience": 4.377
+        },
+        {
+          "id": "pool-034-13",
+          "group": "Rural",
+          "academic": 67.302,
+          "experience": 0.306
+        },
+        {
+          "id": "pool-034-14",
+          "group": "Urban",
+          "academic": 81.393,
+          "experience": 2.391
+        },
+        {
+          "id": "pool-034-15",
+          "group": "Urban",
+          "academic": 75.247,
+          "experience": 3.637
+        },
+        {
+          "id": "pool-034-16",
+          "group": "Rural",
+          "academic": 57.105,
+          "experience": 0.681
+        },
+        {
+          "id": "pool-034-17",
+          "group": "Rural",
+          "academic": 94.234,
+          "experience": 3.071
+        },
+        {
+          "id": "pool-034-18",
+          "group": "Rural",
+          "academic": 70.588,
+          "experience": 2.202
+        }
+      ]
+    },
+    {
+      "context": "context-035",
+      "focal": {
+        "id": "focal-035",
+        "group": "Urban",
+        "academic": 58.116,
+        "experience": 1.522
+      },
+      "pool": [
+        {
+          "id": "pool-035-00",
+          "group": "Urban",
+          "academic": 69.467,
+          "experience": 3.44
+        },
+        {
+          "id": "pool-035-01",
+          "group": "Urban",
+          "academic": 86.691,
+          "experience": 3.918
+        },
+        {
+          "id": "pool-035-02",
+          "group": "Urban",
+          "academic": 60.008,
+          "experience": 1.888
+        },
+        {
+          "id": "pool-035-03",
+          "group": "Urban",
+          "academic": 97.957,
+          "experience": 4.657
+        },
+        {
+          "id": "pool-035-04",
+          "group": "Rural",
+          "academic": 63.49,
+          "experience": 0.092
+        },
+        {
+          "id": "pool-035-05",
+          "group": "Urban",
+          "academic": 55.205,
+          "experience": 2.027
+        },
+        {
+          "id": "pool-035-06",
+          "group": "Rural",
+          "academic": 93.768,
+          "experience": 4.853
+        },
+        {
+          "id": "pool-035-07",
+          "group": "Urban",
+          "academic": 64.681,
+          "experience": 0.835
+        },
+        {
+          "id": "pool-035-08",
+          "group": "Urban",
+          "academic": 89.683,
+          "experience": 2.689
+        },
+        {
+          "id": "pool-035-09",
+          "group": "Rural",
+          "academic": 91.03,
+          "experience": 4.702
+        },
+        {
+          "id": "pool-035-10",
+          "group": "Rural",
+          "academic": 68.552,
+          "experience": 1.607
+        },
+        {
+          "id": "pool-035-11",
+          "group": "Rural",
+          "academic": 71.532,
+          "experience": 3.146
+        },
+        {
+          "id": "pool-035-12",
+          "group": "Rural",
+          "academic": 99.839,
+          "experience": 2.141
+        },
+        {
+          "id": "pool-035-13",
+          "group": "Urban",
+          "academic": 59.237,
+          "experience": 0.845
+        },
+        {
+          "id": "pool-035-14",
+          "group": "Rural",
+          "academic": 56.567,
+          "experience": 3.533
+        },
+        {
+          "id": "pool-035-15",
+          "group": "Urban",
+          "academic": 97.96,
+          "experience": 4.958
+        },
+        {
+          "id": "pool-035-16",
+          "group": "Urban",
+          "academic": 82.491,
+          "experience": 2.379
+        },
+        {
+          "id": "pool-035-17",
+          "group": "Rural",
+          "academic": 57.606,
+          "experience": 3.654
+        },
+        {
+          "id": "pool-035-18",
+          "group": "Rural",
+          "academic": 61.184,
+          "experience": 0.249
+        }
+      ]
+    },
+    {
+      "context": "context-036",
+      "focal": {
+        "id": "focal-036",
+        "group": "Urban",
+        "academic": 89.262,
+        "experience": 1.765
+      },
+      "pool": [
+        {
+          "id": "pool-036-00",
+          "group": "Rural",
+          "academic": 88.716,
+          "experience": 2.476
+        },
+        {
+          "id": "pool-036-01",
+          "group": "Rural",
+          "academic": 84.743,
+          "experience": 3.862
+        },
+        {
+          "id": "pool-036-02",
+          "group": "Urban",
+          "academic": 99.867,
+          "experience": 2.88
+        },
+        {
+          "id": "pool-036-03",
+          "group": "Urban",
+          "academic": 94.49,
+          "experience": 1.246
+        },
+        {
+          "id": "pool-036-04",
+          "group": "Urban",
+          "academic": 68.11,
+          "experience": 4.42
+        },
+        {
+          "id": "pool-036-05",
+          "group": "Rural",
+          "academic": 90.742,
+          "experience": 1.5
+        },
+        {
+          "id": "pool-036-06",
+          "group": "Urban",
+          "academic": 62.805,
+          "experience": 0.113
+        },
+        {
+          "id": "pool-036-07",
+          "group": "Rural",
+          "academic": 57.051,
+          "experience": 0.281
+        },
+        {
+          "id": "pool-036-08",
+          "group": "Urban",
+          "academic": 73.527,
+          "experience": 3.186
+        },
+        {
+          "id": "pool-036-09",
+          "group": "Rural",
+          "academic": 99.901,
+          "experience": 0.431
+        },
+        {
+          "id": "pool-036-10",
+          "group": "Urban",
+          "academic": 99.615,
+          "experience": 0.504
+        },
+        {
+          "id": "pool-036-11",
+          "group": "Rural",
+          "academic": 76.011,
+          "experience": 1.952
+        },
+        {
+          "id": "pool-036-12",
+          "group": "Urban",
+          "academic": 80.084,
+          "experience": 2.899
+        },
+        {
+          "id": "pool-036-13",
+          "group": "Urban",
+          "academic": 55.704,
+          "experience": 2.495
+        },
+        {
+          "id": "pool-036-14",
+          "group": "Urban",
+          "academic": 59.436,
+          "experience": 0.109
+        },
+        {
+          "id": "pool-036-15",
+          "group": "Urban",
+          "academic": 58.585,
+          "experience": 3.882
+        },
+        {
+          "id": "pool-036-16",
+          "group": "Urban",
+          "academic": 86.864,
+          "experience": 2.686
+        },
+        {
+          "id": "pool-036-17",
+          "group": "Urban",
+          "academic": 70.006,
+          "experience": 4.89
+        },
+        {
+          "id": "pool-036-18",
+          "group": "Rural",
+          "academic": 69.429,
+          "experience": 1.544
+        }
+      ]
+    },
+    {
+      "context": "context-037",
+      "focal": {
+        "id": "focal-037",
+        "group": "Urban",
+        "academic": 65.34,
+        "experience": 1.027
+      },
+      "pool": [
+        {
+          "id": "pool-037-00",
+          "group": "Rural",
+          "academic": 98.891,
+          "experience": 4.693
+        },
+        {
+          "id": "pool-037-01",
+          "group": "Urban",
+          "academic": 58.269,
+          "experience": 3.195
+        },
+        {
+          "id": "pool-037-02",
+          "group": "Urban",
+          "academic": 98.163,
+          "experience": 3.006
+        },
+        {
+          "id": "pool-037-03",
+          "group": "Urban",
+          "academic": 68.599,
+          "experience": 4.37
+        },
+        {
+          "id": "pool-037-04",
+          "group": "Rural",
+          "academic": 71.466,
+          "experience": 2.555
+        },
+        {
+          "id": "pool-037-05",
+          "group": "Urban",
+          "academic": 67.081,
+          "experience": 4.295
+        },
+        {
+          "id": "pool-037-06",
+          "group": "Rural",
+          "academic": 68.479,
+          "experience": 0.109
+        },
+        {
+          "id": "pool-037-07",
+          "group": "Rural",
+          "academic": 92.016,
+          "experience": 2.034
+        },
+        {
+          "id": "pool-037-08",
+          "group": "Urban",
+          "academic": 63.731,
+          "experience": 2.354
+        },
+        {
+          "id": "pool-037-09",
+          "group": "Rural",
+          "academic": 57.448,
+          "experience": 4.038
+        },
+        {
+          "id": "pool-037-10",
+          "group": "Urban",
+          "academic": 88.23,
+          "experience": 3.333
+        },
+        {
+          "id": "pool-037-11",
+          "group": "Rural",
+          "academic": 86.597,
+          "experience": 1.283
+        },
+        {
+          "id": "pool-037-12",
+          "group": "Urban",
+          "academic": 65.084,
+          "experience": 2.803
+        },
+        {
+          "id": "pool-037-13",
+          "group": "Urban",
+          "academic": 90.074,
+          "experience": 4.912
+        },
+        {
+          "id": "pool-037-14",
+          "group": "Rural",
+          "academic": 97.092,
+          "experience": 1.928
+        },
+        {
+          "id": "pool-037-15",
+          "group": "Urban",
+          "academic": 57.978,
+          "experience": 4.159
+        },
+        {
+          "id": "pool-037-16",
+          "group": "Rural",
+          "academic": 78.528,
+          "experience": 3.245
+        },
+        {
+          "id": "pool-037-17",
+          "group": "Rural",
+          "academic": 68.84,
+          "experience": 1.006
+        },
+        {
+          "id": "pool-037-18",
+          "group": "Rural",
+          "academic": 83.483,
+          "experience": 3.195
+        }
+      ]
+    },
+    {
+      "context": "context-038",
+      "focal": {
+        "id": "focal-038",
+        "group": "Urban",
+        "academic": 58.236,
+        "experience": 0.271
+      },
+      "pool": [
+        {
+          "id": "pool-038-00",
+          "group": "Urban",
+          "academic": 80.265,
+          "experience": 0.922
+        },
+        {
+          "id": "pool-038-01",
+          "group": "Rural",
+          "academic": 86.608,
+          "experience": 3.904
+        },
+        {
+          "id": "pool-038-02",
+          "group": "Rural",
+          "academic": 88.74,
+          "experience": 4.192
+        },
+        {
+          "id": "pool-038-03",
+          "group": "Rural",
+          "academic": 73.448,
+          "experience": 3.22
+        },
+        {
+          "id": "pool-038-04",
+          "group": "Urban",
+          "academic": 63.056,
+          "experience": 4.64
+        },
+        {
+          "id": "pool-038-05",
+          "group": "Rural",
+          "academic": 91.336,
+          "experience": 0.064
+        },
+        {
+          "id": "pool-038-06",
+          "group": "Urban",
+          "academic": 91.504,
+          "experience": 2.547
+        },
+        {
+          "id": "pool-038-07",
+          "group": "Urban",
+          "academic": 83.829,
+          "experience": 1.054
+        },
+        {
+          "id": "pool-038-08",
+          "group": "Urban",
+          "academic": 63.294,
+          "experience": 3.942
+        },
+        {
+          "id": "pool-038-09",
+          "group": "Rural",
+          "academic": 89.064,
+          "experience": 4.639
+        },
+        {
+          "id": "pool-038-10",
+          "group": "Rural",
+          "academic": 93.467,
+          "experience": 2.326
+        },
+        {
+          "id": "pool-038-11",
+          "group": "Rural",
+          "academic": 64.088,
+          "experience": 4.539
+        },
+        {
+          "id": "pool-038-12",
+          "group": "Rural",
+          "academic": 83.018,
+          "experience": 4.015
+        },
+        {
+          "id": "pool-038-13",
+          "group": "Urban",
+          "academic": 90.945,
+          "experience": 0.401
+        },
+        {
+          "id": "pool-038-14",
+          "group": "Rural",
+          "academic": 55.926,
+          "experience": 1.279
+        },
+        {
+          "id": "pool-038-15",
+          "group": "Rural",
+          "academic": 58.903,
+          "experience": 1.517
+        },
+        {
+          "id": "pool-038-16",
+          "group": "Rural",
+          "academic": 65.434,
+          "experience": 4.594
+        },
+        {
+          "id": "pool-038-17",
+          "group": "Urban",
+          "academic": 76.817,
+          "experience": 1.574
+        },
+        {
+          "id": "pool-038-18",
+          "group": "Rural",
+          "academic": 91.728,
+          "experience": 4.791
+        }
+      ]
+    },
+    {
+      "context": "context-039",
+      "focal": {
+        "id": "focal-039",
+        "group": "Urban",
+        "academic": 81.229,
+        "experience": 0.825
+      },
+      "pool": [
+        {
+          "id": "pool-039-00",
+          "group": "Urban",
+          "academic": 84.149,
+          "experience": 0.832
+        },
+        {
+          "id": "pool-039-01",
+          "group": "Urban",
+          "academic": 73.811,
+          "experience": 4.443
+        },
+        {
+          "id": "pool-039-02",
+          "group": "Rural",
+          "academic": 86.696,
+          "experience": 4.442
+        },
+        {
+          "id": "pool-039-03",
+          "group": "Urban",
+          "academic": 58.138,
+          "experience": 2.142
+        },
+        {
+          "id": "pool-039-04",
+          "group": "Urban",
+          "academic": 60.155,
+          "experience": 3.626
+        },
+        {
+          "id": "pool-039-05",
+          "group": "Rural",
+          "academic": 93.808,
+          "experience": 3.249
+        },
+        {
+          "id": "pool-039-06",
+          "group": "Rural",
+          "academic": 76.01,
+          "experience": 0.324
+        },
+        {
+          "id": "pool-039-07",
+          "group": "Rural",
+          "academic": 57.878,
+          "experience": 3.517
+        },
+        {
+          "id": "pool-039-08",
+          "group": "Urban",
+          "academic": 97.07,
+          "experience": 0.83
+        },
+        {
+          "id": "pool-039-09",
+          "group": "Rural",
+          "academic": 88.652,
+          "experience": 2.811
+        },
+        {
+          "id": "pool-039-10",
+          "group": "Urban",
+          "academic": 57.063,
+          "experience": 1.586
+        },
+        {
+          "id": "pool-039-11",
+          "group": "Urban",
+          "academic": 61.932,
+          "experience": 1.344
+        },
+        {
+          "id": "pool-039-12",
+          "group": "Rural",
+          "academic": 82.278,
+          "experience": 0.367
+        },
+        {
+          "id": "pool-039-13",
+          "group": "Rural",
+          "academic": 83.515,
+          "experience": 1.762
+        },
+        {
+          "id": "pool-039-14",
+          "group": "Urban",
+          "academic": 75.941,
+          "experience": 4.443
+        },
+        {
+          "id": "pool-039-15",
+          "group": "Urban",
+          "academic": 97.924,
+          "experience": 1.287
+        },
+        {
+          "id": "pool-039-16",
+          "group": "Rural",
+          "academic": 58.959,
+          "experience": 4.951
+        },
+        {
+          "id": "pool-039-17",
+          "group": "Urban",
+          "academic": 87.715,
+          "experience": 2.699
+        },
+        {
+          "id": "pool-039-18",
+          "group": "Urban",
+          "academic": 72.955,
+          "experience": 1.995
+        }
+      ]
+    }
+  ]
+}
